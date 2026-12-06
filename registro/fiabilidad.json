@@ -1,0 +1,72 @@
+{
+  "1x2_empate": {
+    "brier": 0.1845,
+    "n": 2360,
+    "skill": 0.0126
+  },
+  "1x2_local": {
+    "brier": 0.2126,
+    "n": 2360,
+    "skill": 0.1383
+  },
+  "1x2_visitante": {
+    "brier": 0.1873,
+    "n": 2360,
+    "skill": 0.1228
+  },
+  "ambos_no": {
+    "brier": 0.2451,
+    "n": 2360,
+    "skill": 0.012
+  },
+  "ambos_si": {
+    "brier": 0.2451,
+    "n": 2360,
+    "skill": 0.012
+  },
+  "corners_mas": {
+    "brier": 0.2244,
+    "n": 11800,
+    "skill": 0.0081
+  },
+  "corners_menos": {
+    "brier": 0.2244,
+    "n": 11800,
+    "skill": 0.0081
+  },
+  "dc_12": {
+    "brier": 0.1845,
+    "n": 2360,
+    "skill": 0.0126
+  },
+  "dc_1x": {
+    "brier": 0.1873,
+    "n": 2360,
+    "skill": 0.1228
+  },
+  "dc_x2": {
+    "brier": 0.2126,
+    "n": 2360,
+    "skill": 0.1383
+  },
+  "goles_mas": {
+    "brier": 0.206,
+    "n": 7080,
+    "skill": 0.0323
+  },
+  "goles_menos": {
+    "brier": 0.206,
+    "n": 7080,
+    "skill": 0.0323
+  },
+  "tarjetas_mas": {
+    "brier": 0.2035,
+    "n": 9440,
+    "skill": 0.0321
+  },
+  "tarjetas_menos": {
+    "brier": 0.2035,
+    "n": 9440,
+    "skill": 0.0321
+  }
+}

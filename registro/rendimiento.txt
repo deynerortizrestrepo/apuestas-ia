@@ -1,0 +1,8 @@
+RENDIMIENTO DEL MODELO EN PARTIDOS REALES (todas las predicciones de todos los partidos)
+  skill = mejora sobre la tasa histórica de cada mercado (>0 bien; compara con el backtest)
+  Aún no hay predicciones resueltas (football-data publica resultados con 1-3 días de retraso).
+  Corrección de calibración (cómo queda un 75% del modelo): 1x2_empate 75%→77%, 1x2_local 75%→82%, 1x2_visitante 75%→81%, ambos_no 75%→74%, corners_menos 75%→74%, dc_1x 75%→78%, dc_x2 75%→79%, goles_mas 75%→76%
+
+CANDIDATAS: aún no hay registro.
+
+MIS COMBINADAS: sin registros en picks.csv

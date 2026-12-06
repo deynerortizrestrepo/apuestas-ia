@@ -1,0 +1,83 @@
+RESUMEN DEL DÍA 2026-12-06 (generado 2026-12-06 13:51 Bogotá)
+
+CANDIDATOS
+prob = probabilidad del modelo ya calibrada | cuota_justa = 1/prob | cuota_min = cuota mínima de tu casa para que valga la pena (justa + 3%) | cuota_ref = promedio de casas (solo 1X2 y 2.5 goles) | edge = prob − prob del mercado sin margen | fiab = qué tan bien predice el modelo ese tipo de mercado en el backtest
+
+id | hora | liga | partido | mercado | prob | cuota_justa | cuota_min | cuota_ref | edge | fiab
+C1 | 08:00 | LaLiga | Osasuna vs Elche | Doble oportunidad 1X | 78% | 1.29 | 1.33 | - | +3.5% | alta
+C2 | 06:30 | Serie A | Genoa vs Torino | Doble oportunidad 12 | 73% | 1.37 | 1.41 | - | +3.3% | baja
+C3 | 09:00 | Premier League | Everton vs Fulham | Doble oportunidad 1X | 72% | 1.38 | 1.43 | - | +3.3% | alta
+C4 | 11:30 | Bundesliga | Elversberg vs Stuttgart | Goles: más de 2.5 | 73% | 1.38 | 1.42 | 1.35 | +3.0% | media
+C5 | 14:45 | Ligue 1 | Marseille vs Nice | Doble oportunidad 1X | 75% | 1.33 | 1.37 | - | +2.9% | alta
+C6 | 11:30 | Premier League | Tottenham vs Arsenal | Doble oportunidad X2 | 78% | 1.28 | 1.31 | - | +2.9% | alta
+C7 | 14:45 | Ligue 1 | Marseille vs Nice | Goles: más de 2.5 | 66% | 1.52 | 1.57 | 1.49 | +2.8% | media
+C8 | 09:30 | Bundesliga | Schalke 04 vs Dortmund | Doble oportunidad X2 | 82% | 1.21 | 1.25 | - | +1.8% | alta
+C9 | 09:00 | Serie A | Lazio vs Atalanta | Doble oportunidad 12 | 77% | 1.30 | 1.34 | - | +1.7% | baja
+C10 | 11:15 | Ligue 1 | Rennes vs Brest | Doble oportunidad 12 | 76% | 1.32 | 1.36 | - | +1.6% | baja
+C11 | 12:30 | LaLiga | Getafe vs Valencia | Doble oportunidad 1X | 72% | 1.39 | 1.44 | - | +1.3% | alta
+C12 | 10:15 | LaLiga | Ath Bilbao vs Real Madrid | Doble oportunidad X2 | 82% | 1.22 | 1.26 | - | +0.4% | alta
+C13 | 09:00 | Ligue 1 | Troyes vs Lyon | Doble oportunidad 12 | 74% | 1.35 | 1.39 | - | +0.2% | baja
+C14 | 09:00 | Premier League | Newcastle vs Sunderland | Córners: más de 7.5 | 75% | 1.33 | 1.37 | - | - | baja
+C15 | 09:00 | Premier League | Everton vs Fulham | Tarjetas: menos de 4.5 | 75% | 1.34 | 1.38 | - | - | media
+C16 | 08:00 | LaLiga | Osasuna vs Elche | Córners: menos de 11.5 | 75% | 1.33 | 1.37 | - | - | baja
+C17 | 11:30 | Premier League | Tottenham vs Arsenal | Goles: menos de 3.5 | 76% | 1.32 | 1.36 | - | - | media
+C18 | 14:45 | Serie A | Milan vs Parma | Córners: menos de 11.5 | 76% | 1.32 | 1.36 | - | - | baja
+C19 | 09:00 | Ligue 1 | Troyes vs Lyon | Tarjetas: menos de 5.5 | 76% | 1.32 | 1.36 | - | - | media
+C20 | 09:00 | Premier League | Newcastle vs Sunderland | Doble oportunidad 12 | 74% | 1.35 | 1.39 | - | -0.9% | baja
+C21 | 06:30 | Serie A | Genoa vs Torino | Tarjetas: más de 2.5 | 74% | 1.35 | 1.39 | - | - | media
+C22 | 11:15 | Ligue 1 | Rennes vs Brest | Córners: más de 7.5 | 74% | 1.35 | 1.39 | - | - | baja
+C23 | 15:00 | LaLiga | Ath Madrid vs Betis | Córners: más de 7.5 | 74% | 1.36 | 1.40 | - | - | baja
+C24 | 12:00 | Serie A | Juventus vs Udinese | Córners: menos de 11.5 | 73% | 1.36 | 1.40 | - | - | baja
+C25 | 12:00 | Serie A | Juventus vs Udinese | Goles: más de 1.5 | 77% | 1.30 | 1.34 | - | - | media
+
+CONTEXTO DEL MODELO POR PARTIDO
+- Schalke 04 vs Dortmund (Bundesliga, 09:30 Bogotá) | goles esperados 1.03-1.70 (mezclado con cuotas) | córners esperados 9.7 | tarjetas esperadas 3.7
+- Elversberg vs Stuttgart (Bundesliga, 11:30 Bogotá) | goles esperados 1.72-1.98 (mezclado con cuotas) | córners esperados 10.3 | tarjetas esperadas 3.8
+- Everton vs Fulham (Premier League, 09:00 Bogotá) | goles esperados 1.38-1.14 (mezclado con cuotas) | córners esperados 9.7 | tarjetas esperadas 3.4 | árbitro S Barrott, saca 11% menos tarjetas de lo esperado en 33 partidos; no se usa en el cálculo
+- Newcastle vs Sunderland (Premier League, 09:00 Bogotá) | goles esperados 1.74-1.13 (mezclado con cuotas) | córners esperados 9.8 | tarjetas esperadas 4.8 | árbitro P Tierney, saca 4% menos tarjetas de lo esperado en 19 partidos; no se usa en el cálculo
+- Tottenham vs Arsenal (Premier League, 11:30 Bogotá) | goles esperados 1.05-1.47 (mezclado con cuotas) | córners esperados 10.1 | tarjetas esperadas 4.4 | árbitro M Oliver, saca 17% menos tarjetas de lo esperado en 39 partidos; no se usa en el cálculo
+- Troyes vs Lyon (Ligue 1, 09:00 Bogotá) | goles esperados 1.30-1.47 (mezclado con cuotas) | córners esperados 9.6 | tarjetas esperadas 4.2
+- Rennes vs Brest (Ligue 1, 11:15 Bogotá) | goles esperados 1.74-1.16 (mezclado con cuotas) | córners esperados 9.9 | tarjetas esperadas 3.6
+- Marseille vs Nice (Ligue 1, 14:45 Bogotá) | goles esperados 1.94-1.39 (mezclado con cuotas) | córners esperados 9.4 | tarjetas esperadas 4.1
+- Genoa vs Torino (Serie A, 06:30 Bogotá) | goles esperados 1.33-1.08 (mezclado con cuotas) | córners esperados 8.9 | tarjetas esperadas 3.9
+- Lazio vs Atalanta (Serie A, 09:00 Bogotá) | goles esperados 1.74-1.37 (mezclado con cuotas) | córners esperados 9.0 | tarjetas esperadas 4.1
+- Juventus vs Udinese (Serie A, 12:00 Bogotá) | goles esperados 1.90-0.84 (mezclado con cuotas) | córners esperados 9.4 | tarjetas esperadas 3.2
+- Milan vs Parma (Serie A, 14:45 Bogotá) | goles esperados 2.07-0.79 (mezclado con cuotas) | córners esperados 9.2 | tarjetas esperadas 3.3
+- Osasuna vs Elche (LaLiga, 08:00 Bogotá) | goles esperados 1.48-1.01 (mezclado con cuotas) | córners esperados 9.2 | tarjetas esperadas 5.1
+- Ath Bilbao vs Real Madrid (LaLiga, 10:15 Bogotá) | goles esperados 1.13-1.83 (mezclado con cuotas) | córners esperados 9.9 | tarjetas esperadas 4.8
+- Getafe vs Valencia (LaLiga, 12:30 Bogotá) | goles esperados 1.12-0.96 (mezclado con cuotas) | córners esperados 9.5 | tarjetas esperadas 4.8
+- Ath Madrid vs Betis (LaLiga, 15:00 Bogotá) | goles esperados 1.94-1.14 (mezclado con cuotas) | córners esperados 10.0 | tarjetas esperadas 4.1
+
+REGISTRAR LA COMBINADA (un clic): abre este enlace cambiando ids y cuotas, y pulsa 'Create'
+https://github.com/deynerortizrestrepo/apuestas-ia/issues/new?title=picks&body=2026-12-06,C1@1.30,C4@1.45
+
+RENDIMIENTO DEL MODELO EN PARTIDOS REALES (todas las predicciones de todos los partidos)
+  skill = mejora sobre la tasa histórica de cada mercado (>0 bien; compara con el backtest)
+  Aún no hay predicciones resueltas (football-data publica resultados con 1-3 días de retraso).
+  Corrección de calibración (cómo queda un 75% del modelo): 1x2_empate 75%→77%, 1x2_local 75%→82%, 1x2_visitante 75%→81%, ambos_no 75%→74%, corners_menos 75%→74%, dc_1x 75%→78%, dc_x2 75%→79%, goles_mas 75%→76%
+
+CANDIDATAS: aún no hay registro.
+
+MIS COMBINADAS: sin registros en picks.csv
+
+
+BACKTEST (resumen; informe completo en registro/backtest.txt)
+BACKTEST DEL MODELO (Premier League, LaLiga, Serie A, Bundesliga, Ligue 1; temporadas 2526, 2627)
+   dijo 50%-60%   pasó 55%  (prob media 55%, n=5779)
+   dijo 60%-70%   pasó 65%  (prob media 65%, n=5164)
+   dijo 70%-80%   pasó 75%  (prob media 75%, n=5776)
+   dijo 80%-90%   pasó 84%  (prob media 84%, n=1892)
+   dijo 90%-100%  pasó 93%  (prob media 92%, n=125)
+   corners    n=  654 | prob media 75% | pasó 75%
+   goles      n=  336 | prob media 74% | pasó 76%
+   resultado  n=  902 | prob media 75% | pasó 74%
+   tarjetas   n=  450 | prob media 75% | pasó 73%
+   Combinadas de 5 patas: 71 días | el modelo esperaba ganar 24% | se ganaron 17%
+   1x2_empate         n= 1171 | Brier modelo 0.1812 | Brier cierre 0.1803 | gana el mercado
+   1x2_local          n= 1171 | Brier modelo 0.2126 | Brier cierre 0.2099 | gana el mercado
+   1x2_visitante      n= 1171 | Brier modelo 0.1895 | Brier cierre 0.1874 | gana el mercado
+   dc_12              n= 1171 | Brier modelo 0.1812 | Brier cierre 0.1803 | gana el mercado
+   dc_1x              n= 1171 | Brier modelo 0.1895 | Brier cierre 0.1874 | gana el mercado
+   dc_x2              n= 1171 | Brier modelo 0.2126 | Brier cierre 0.2099 | gana el mercado
+   goles_mas          n= 1171 | Brier modelo 0.2363 | Brier cierre 0.2337 | gana el mercado
+   goles_menos        n= 1171 | Brier modelo 0.2363 | Brier cierre 0.2337 | gana el mercado
