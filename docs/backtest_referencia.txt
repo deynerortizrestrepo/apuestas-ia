@@ -1,0 +1,47 @@
+(Informe generado al armar la v2, con datos de football-data sin cuotas: por eso no trae la sección 5 contra el mercado.)
+
+BACKTEST DEL MODELO (Premier League, LaLiga, Serie A, Bundesliga, Ligue 1; temporadas 2425, 2526)
+3504 partidos, 112110 predicciones, del 2024-08-15 al 2026-05-24
+Parámetros: vida media {'goles': 365, 'tiros': 365, 'xg': 365, 'corners': 400, 'tarjetas': 250} d, K_EQUIPO {'goles': 6, 'tiros': 6, 'xg': 6, 'corners': 60, 'tarjetas': 12}, PESO_TIROS 0.6, DIXON_COLES True, W_MERCADO 0.5
+
+1) CALIDAD POR TIPO DE MERCADO (todo el backtest, probabilidades sin calibrar)
+   skill > 0 = el modelo predice mejor que la tasa histórica de ese mercado; más alto es mejor (0.05 ya es útil en apuestas)
+   grupo                   n  acierto  prob media   Brier   skill
+   1x2_empate           3504      25%         25%   0.187   0.006
+   1x2_local            3504      43%         43%   0.218   0.112
+   1x2_visitante        3504      32%         32%   0.195   0.103
+   ambos_no             3504      45%         45%   0.247   0.002
+   ambos_si             3504      55%         55%   0.247   0.002
+   corners_mas         17515      49%         50%   0.223   0.012
+   corners_menos       17515      51%         50%   0.223   0.012
+   dc_12                3504      75%         75%   0.187   0.006
+   dc_1x                3504      68%         68%   0.195   0.103
+   dc_x2                3504      57%         57%   0.218   0.112
+   goles_mas           10512      54%         54%   0.208   0.022
+   goles_menos         10512      46%         46%   0.208   0.022
+   tarjetas_mas        14012      50%         52%   0.206   0.023
+   tarjetas_menos      14012      50%         48%   0.206   0.023
+
+2) ¿AYUDA LA CALIBRACIÓN? (ajustada con partidos antes de 2025-05-20, medida después)
+   corners    Brier sin calibrar 0.2234 -> calibrado 0.2236 (no mejora)
+   goles      Brier sin calibrar 0.2184 -> calibrado 0.2183 (mejora)
+   resultado  Brier sin calibrar 0.2004 -> calibrado 0.1995 (mejora)
+   tarjetas   Brier sin calibrar 0.2047 -> calibrado 0.2054 (no mejora)
+
+3) CALIBRACIÓN EN LA ZONA QUE SE APUESTA (segunda mitad, prob. calibrada)
+   Si el modelo dice 70-80%, debería pasar entre 70% y 80% de las veces.
+   dijo 50%-60%   pasó 55%  (prob media 55%, n=9289)
+   dijo 60%-70%   pasó 65%  (prob media 65%, n=8221)
+   dijo 70%-80%   pasó 75%  (prob media 75%, n=8693)
+   dijo 80%-90%   pasó 84%  (prob media 83%, n=2246)
+   dijo 90%-100%  pasó 96%  (prob media 92%, n=95)
+
+4) CANDIDATAS SIMULADAS (las que el resumen diario te habría mostrado)
+   corners    n= 1138 | prob media 75% | pasó 75%
+   goles      n=  599 | prob media 75% | pasó 76%
+   resultado  n= 1115 | prob media 75% | pasó 75%
+   tarjetas   n=  716 | prob media 75% | pasó 74%
+   Combinadas de 5 patas: 100 días | el modelo esperaba ganar 24% | se ganaron 28%
+   (para ganar dinero, la cuota total debe ser mayor que 4.2 en promedio)
+
+Calibración guardada para 14 grupos de mercado. Tiempo: 22 s
