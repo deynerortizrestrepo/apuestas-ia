@@ -1,0 +1,125 @@
+name: Apuestas IA
+
+on:
+  schedule:
+    - cron: "17 11 * * *"   # 6:17 a. m. Bogotá: evalúa resultados y genera el resumen de HOY
+    - cron: "17 1 * * *"    # 8:17 p. m. Bogotá: genera el resumen de MAÑANA (para revisarlo con calma)
+  workflow_dispatch:        # botón "Run workflow" para correrlo a mano
+    inputs:
+      accion:
+        description: "Qué hacer"
+        type: choice
+        default: resumen_hoy
+        options: [resumen_hoy, resumen_manana, picks, cierre, arbitro, backtest]
+      texto:
+        description: "Solo para picks/cierre/arbitro. Ej: 2026-12-06,C1@1.30,C4@1.45"
+        required: false
+        default: ""
+  issues:                   # registrar con un enlace: issue titulado picks, cierre o arbitro
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:                # nunca dos corridas a la vez (evita choques al guardar)
+  group: apuestas-ia
+  cancel-in-progress: false
+
+jobs:
+  correr:
+    # Los issues solo se procesan si los abre el dueño del repositorio y el título es una acción conocida
+    if: >-
+      github.event_name != 'issues' ||
+      (github.event.issue.user.login == github.repository_owner &&
+       contains(fromJSON('["picks","cierre","arbitro"]'), github.event.issue.title))
+    runs-on: ubuntu-latest
+    env:
+      EVENTO: ${{ github.event_name }}
+      CRON: ${{ github.event.schedule }}
+      ACCION_MANUAL: ${{ inputs.accion }}
+      TITULO_ISSUE: ${{ github.event.issue.title }}
+      TEXTO_MANUAL: ${{ inputs.texto }}
+      TEXTO_ISSUE: ${{ github.event.issue.body }}
+      NUM_ISSUE: ${{ github.event.issue.number }}
+      GH_TOKEN: ${{ github.token }}
+      TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+
+      - name: Decidir qué hacer
+        run: |
+          if [ "$EVENTO" = "schedule" ]; then
+            if [ "$CRON" = "17 1 * * *" ]; then ACCION=resumen_manana; else ACCION=resumen_hoy; fi
+            TEXTO=""
+          elif [ "$EVENTO" = "issues" ]; then
+            ACCION="$TITULO_ISSUE"; TEXTO="$TEXTO_ISSUE"
+          else
+            ACCION="$ACCION_MANUAL"; TEXTO="$TEXTO_MANUAL"
+          fi
+          echo "ACCION=$ACCION" >> "$GITHUB_ENV"
+          { echo "TEXTO<<FIN_TEXTO"; echo "$TEXTO"; echo "FIN_TEXTO"; } >> "$GITHUB_ENV"
+          echo "Acción: $ACCION"
+
+      - name: Backtest (solo si no existe o si lo pides)
+        if: env.ACCION == 'backtest' || hashFiles('registro/backtest.txt') == ''
+        run: python scripts/backtest.py
+
+      - name: Evaluar días anteriores
+        if: startsWith(env.ACCION, 'resumen') || env.ACCION == 'backtest'
+        run: python scripts/evaluar.py
+
+      - name: Resumen de hoy
+        if: env.ACCION == 'resumen_hoy'
+        run: python scripts/generar_resumen.py
+
+      - name: Resumen de mañana
+        if: env.ACCION == 'resumen_manana'
+        run: python scripts/generar_resumen.py --manana
+
+      - name: Registrar picks / cierre / árbitro
+        id: registrar
+        if: env.ACCION == 'picks' || env.ACCION == 'cierre' || env.ACCION == 'arbitro'
+        continue-on-error: true
+        run: python scripts/registrar.py "$ACCION" "$TEXTO"
+
+      - name: Rehacer el resumen con el árbitro nuevo
+        if: env.ACCION == 'arbitro' && hashFiles('salida/fecha_a_regenerar.txt') != ''
+        run: |
+          python scripts/generar_resumen.py --fecha "$(cat salida/fecha_a_regenerar.txt)"
+          rm salida/fecha_a_regenerar.txt
+
+      - name: Guardar en el repositorio
+        run: |
+          git config user.name "bot-apuestas"
+          git config user.email "bot-apuestas@users.noreply.github.com"
+          git add registro salida
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+          git commit -m "${ACCION} $(TZ=America/Bogota date +%F)"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
+
+      - name: Responder y cerrar el issue
+        if: env.EVENTO == 'issues'
+        run: |
+          if [ -f salida/registro_log.txt ]; then cp salida/registro_log.txt /tmp/respuesta.txt; else echo "No hubo salida." > /tmp/respuesta.txt; fi
+          gh issue comment "$NUM_ISSUE" --repo "$GITHUB_REPOSITORY" --body-file /tmp/respuesta.txt
+          gh issue close "$NUM_ISSUE" --repo "$GITHUB_REPOSITORY"
+
+      - name: Avisar por Telegram (opcional)
+        if: startsWith(env.ACCION, 'resumen')
+        run: python scripts/notificar.py
+
+      - name: Marcar error si el registro falló
+        if: steps.registrar.outcome == 'failure'
+        run: |
+          echo "El registro no se pudo hacer. Mira el comentario en el issue o el log de arriba."
+          exit 1
