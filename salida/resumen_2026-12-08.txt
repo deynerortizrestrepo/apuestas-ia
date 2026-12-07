@@ -1,0 +1,35 @@
+RESUMEN DEL DÍA 2026-12-08 (generado 2026-12-07 04:52 Bogotá)
+
+No hay partidos de las ligas seguidas en esta fecha, o ninguno tiene selecciones en el rango. Hoy no hay combinada.
+
+RENDIMIENTO DEL MODELO EN PARTIDOS REALES (todas las predicciones de todos los partidos)
+  skill = mejora sobre la tasa histórica de cada mercado (>0 bien; compara con el backtest)
+  Aún no hay predicciones resueltas (football-data publica resultados con 1-3 días de retraso).
+  Corrección de calibración (cómo queda un 75% del modelo): 1x2_empate 75%→77%, 1x2_local 75%→82%, 1x2_visitante 75%→81%, ambos_no 75%→74%, corners_menos 75%→74%, dc_1x 75%→78%, dc_x2 75%→79%, goles_mas 75%→76%
+
+CANDIDATAS (las que el resumen te mostró, las hayas elegido o no)
+  Aún sin resultados.
+
+MIS COMBINADAS (paper trading, 1 unidad por combinada)
+
+
+BACKTEST (resumen; informe completo en registro/backtest.txt)
+BACKTEST DEL MODELO (Premier League, LaLiga, Serie A, Bundesliga, Ligue 1; temporadas 2526, 2627)
+   dijo 50%-60%   pasó 55%  (prob media 55%, n=5779)
+   dijo 60%-70%   pasó 65%  (prob media 65%, n=5164)
+   dijo 70%-80%   pasó 75%  (prob media 75%, n=5776)
+   dijo 80%-90%   pasó 84%  (prob media 84%, n=1892)
+   dijo 90%-100%  pasó 93%  (prob media 92%, n=125)
+   corners    n=  654 | prob media 75% | pasó 75%
+   goles      n=  336 | prob media 74% | pasó 76%
+   resultado  n=  902 | prob media 75% | pasó 74%
+   tarjetas   n=  450 | prob media 75% | pasó 73%
+   Combinadas de 5 patas: 71 días | el modelo esperaba ganar 24% | se ganaron 17%
+   1x2_empate         n= 1171 | Brier modelo 0.1812 | Brier cierre 0.1803 | gana el mercado
+   1x2_local          n= 1171 | Brier modelo 0.2126 | Brier cierre 0.2099 | gana el mercado
+   1x2_visitante      n= 1171 | Brier modelo 0.1895 | Brier cierre 0.1874 | gana el mercado
+   dc_12              n= 1171 | Brier modelo 0.1812 | Brier cierre 0.1803 | gana el mercado
+   dc_1x              n= 1171 | Brier modelo 0.1895 | Brier cierre 0.1874 | gana el mercado
+   dc_x2              n= 1171 | Brier modelo 0.2126 | Brier cierre 0.2099 | gana el mercado
+   goles_mas          n= 1171 | Brier modelo 0.2363 | Brier cierre 0.2337 | gana el mercado
+   goles_menos        n= 1171 | Brier modelo 0.2363 | Brier cierre 0.2337 | gana el mercado
