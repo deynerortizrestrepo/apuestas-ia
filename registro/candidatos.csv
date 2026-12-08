@@ -1,26 +1,32 @@
 fecha,id,liga,div,hora,local,visitante,arbitro,mercado,familia,grupo,prob_modelo,prob,cuota_justa,cuota_min,cuota_ref,prob_mercado,edge,resultado
-2026-12-06,C1,LaLiga,SP1,08:00,Osasuna,Elche,,dc_1x,resultado,dc_1x,0.7474,0.777,1.29,1.33,,0.7416,0.0354,
-2026-12-06,C2,Serie A,I1,06:30,Genoa,Torino,,dc_12,resultado,dc_12,0.7343,0.7308,1.37,1.41,,0.6976,0.0332,
-2026-12-06,C3,Premier League,E0,09:00,Everton,Fulham,S Barrott,dc_1x,resultado,dc_1x,0.7003,0.7224,1.38,1.43,,0.6894,0.033,
-2026-12-06,C4,Bundesliga,D1,11:30,Elversberg,Stuttgart,,goles_mas_2.5,goles,goles_mas,0.7151,0.7258,1.38,1.42,1.35,0.6959,0.0299,
-2026-12-06,C5,Ligue 1,F1,14:45,Marseille,Nice,,dc_1x,resultado,dc_1x,0.7267,0.7533,1.33,1.37,,0.7242,0.0291,
-2026-12-06,C6,Premier League,E0,11:30,Tottenham,Arsenal,M Oliver,dc_x2,resultado,dc_x2,0.742,0.784,1.28,1.31,,0.755,0.029,
-2026-12-06,C7,Ligue 1,F1,14:45,Marseille,Nice,,goles_mas_2.5,goles,goles_mas,0.6459,0.6559,1.52,1.57,1.49,0.6275,0.0284,
-2026-12-06,C8,Bundesliga,D1,09:30,Schalke 04,Dortmund,,dc_x2,resultado,dc_x2,0.7767,0.8232,1.21,1.25,,0.805,0.0182,
-2026-12-06,C9,Serie A,I1,09:00,Lazio,Atalanta,,dc_12,resultado,dc_12,0.7728,0.7714,1.3,1.34,,0.7549,0.0165,
-2026-12-06,C10,Ligue 1,F1,11:15,Rennes,Brest,,dc_12,resultado,dc_12,0.7592,0.7571,1.32,1.36,,0.7412,0.0159,
-2026-12-06,C11,LaLiga,SP1,12:30,Getafe,Valencia,,dc_1x,resultado,dc_1x,0.696,0.7173,1.39,1.44,,0.7046,0.0127,
-2026-12-06,C12,LaLiga,SP1,10:15,Ath Bilbao,Real Madrid,,dc_x2,resultado,dc_x2,0.7724,0.8185,1.22,1.26,,0.8142,0.0043,
-2026-12-06,C13,Ligue 1,F1,09:00,Troyes,Lyon,,dc_12,resultado,dc_12,0.7416,0.7385,1.35,1.39,,0.7366,0.0019,
-2026-12-06,C14,Premier League,E0,09:00,Newcastle,Sunderland,P Tierney,corners_mas_7.5,corners,corners_mas,0.761,0.7512,1.33,1.37,,,,
-2026-12-06,C15,Premier League,E0,09:00,Everton,Fulham,S Barrott,tarjetas_menos_4.5,tarjetas,tarjetas_menos,0.7406,0.7487,1.34,1.38,,,,
-2026-12-06,C16,LaLiga,SP1,08:00,Osasuna,Elche,,corners_menos_11.5,corners,corners_menos,0.7671,0.7537,1.33,1.37,,,,
-2026-12-06,C17,Premier League,E0,11:30,Tottenham,Arsenal,M Oliver,goles_menos_3.5,goles,goles_menos,0.7538,0.755,1.32,1.36,,,,
-2026-12-06,C18,Serie A,I1,14:45,Milan,Parma,,corners_menos_11.5,corners,corners_menos,0.7721,0.7586,1.32,1.36,,,,
-2026-12-06,C19,Ligue 1,F1,09:00,Troyes,Lyon,,tarjetas_menos_5.5,tarjetas,tarjetas_menos,0.7517,0.7598,1.32,1.36,,,,
-2026-12-06,C20,Premier League,E0,09:00,Newcastle,Sunderland,P Tierney,dc_12,resultado,dc_12,0.7431,0.7401,1.35,1.39,,0.749,-0.0089,
-2026-12-06,C21,Serie A,I1,06:30,Genoa,Torino,,tarjetas_mas_2.5,tarjetas,tarjetas_mas,0.7419,0.7401,1.35,1.39,,,,
-2026-12-06,C22,Ligue 1,F1,11:15,Rennes,Brest,,corners_mas_7.5,corners,corners_mas,0.7485,0.7391,1.35,1.39,,,,
-2026-12-06,C23,LaLiga,SP1,15:00,Ath Madrid,Betis,,corners_mas_7.5,corners,corners_mas,0.7471,0.7378,1.36,1.4,,,,
-2026-12-06,C24,Serie A,I1,12:00,Juventus,Udinese,,corners_menos_11.5,corners,corners_menos,0.748,0.7349,1.36,1.4,,,,
-2026-12-06,C25,Serie A,I1,12:00,Juventus,Udinese,,goles_mas_1.5,goles,goles_mas,0.7555,0.7663,1.3,1.34,,,,
+2026-12-06,C1,LaLiga,SP1,08:00,Osasuna,Elche,,dc_1x,resultado,dc_1x,0.7474,0.777,1.29,1.33,,0.7416,0.0354,1
+2026-12-06,C2,Serie A,I1,06:30,Genoa,Torino,,dc_12,resultado,dc_12,0.7343,0.7308,1.37,1.41,,0.6976,0.0332,0
+2026-12-06,C3,Premier League,E0,09:00,Everton,Fulham,S Barrott,dc_1x,resultado,dc_1x,0.7003,0.7224,1.38,1.43,,0.6894,0.033,1
+2026-12-06,C4,Bundesliga,D1,11:30,Elversberg,Stuttgart,,goles_mas_2.5,goles,goles_mas,0.7151,0.7258,1.38,1.42,1.35,0.6959,0.0299,1
+2026-12-06,C5,Ligue 1,F1,14:45,Marseille,Nice,,dc_1x,resultado,dc_1x,0.7267,0.7533,1.33,1.37,,0.7242,0.0291,1
+2026-12-06,C6,Premier League,E0,11:30,Tottenham,Arsenal,M Oliver,dc_x2,resultado,dc_x2,0.742,0.784,1.28,1.31,,0.755,0.029,1
+2026-12-06,C7,Ligue 1,F1,14:45,Marseille,Nice,,goles_mas_2.5,goles,goles_mas,0.6459,0.6559,1.52,1.57,1.49,0.6275,0.0284,0
+2026-12-06,C8,Bundesliga,D1,09:30,Schalke 04,Dortmund,,dc_x2,resultado,dc_x2,0.7767,0.8232,1.21,1.25,,0.805,0.0182,1
+2026-12-06,C9,Serie A,I1,09:00,Lazio,Atalanta,,dc_12,resultado,dc_12,0.7728,0.7714,1.3,1.34,,0.7549,0.0165,0
+2026-12-06,C10,Ligue 1,F1,11:15,Rennes,Brest,,dc_12,resultado,dc_12,0.7592,0.7571,1.32,1.36,,0.7412,0.0159,1
+2026-12-06,C11,LaLiga,SP1,12:30,Getafe,Valencia,,dc_1x,resultado,dc_1x,0.696,0.7173,1.39,1.44,,0.7046,0.0127,0
+2026-12-06,C12,LaLiga,SP1,10:15,Ath Bilbao,Real Madrid,,dc_x2,resultado,dc_x2,0.7724,0.8185,1.22,1.26,,0.8142,0.0043,1
+2026-12-06,C13,Ligue 1,F1,09:00,Troyes,Lyon,,dc_12,resultado,dc_12,0.7416,0.7385,1.35,1.39,,0.7366,0.0019,1
+2026-12-06,C14,Premier League,E0,09:00,Newcastle,Sunderland,P Tierney,corners_mas_7.5,corners,corners_mas,0.761,0.7512,1.33,1.37,,,,1
+2026-12-06,C15,Premier League,E0,09:00,Everton,Fulham,S Barrott,tarjetas_menos_4.5,tarjetas,tarjetas_menos,0.7406,0.7487,1.34,1.38,,,,1
+2026-12-06,C16,LaLiga,SP1,08:00,Osasuna,Elche,,corners_menos_11.5,corners,corners_menos,0.7671,0.7537,1.33,1.37,,,,0
+2026-12-06,C17,Premier League,E0,11:30,Tottenham,Arsenal,M Oliver,goles_menos_3.5,goles,goles_menos,0.7538,0.755,1.32,1.36,,,,1
+2026-12-06,C18,Serie A,I1,14:45,Milan,Parma,,corners_menos_11.5,corners,corners_menos,0.7721,0.7586,1.32,1.36,,,,1
+2026-12-06,C19,Ligue 1,F1,09:00,Troyes,Lyon,,tarjetas_menos_5.5,tarjetas,tarjetas_menos,0.7517,0.7598,1.32,1.36,,,,1
+2026-12-06,C20,Premier League,E0,09:00,Newcastle,Sunderland,P Tierney,dc_12,resultado,dc_12,0.7431,0.7401,1.35,1.39,,0.749,-0.0089,1
+2026-12-06,C21,Serie A,I1,06:30,Genoa,Torino,,tarjetas_mas_2.5,tarjetas,tarjetas_mas,0.7419,0.7401,1.35,1.39,,,,1
+2026-12-06,C22,Ligue 1,F1,11:15,Rennes,Brest,,corners_mas_7.5,corners,corners_mas,0.7485,0.7391,1.35,1.39,,,,0
+2026-12-06,C23,LaLiga,SP1,15:00,Ath Madrid,Betis,,corners_mas_7.5,corners,corners_mas,0.7471,0.7378,1.36,1.4,,,,1
+2026-12-06,C24,Serie A,I1,12:00,Juventus,Udinese,,corners_menos_11.5,corners,corners_menos,0.748,0.7349,1.36,1.4,,,,1
+2026-12-06,C25,Serie A,I1,12:00,Juventus,Udinese,,goles_mas_1.5,goles,goles_mas,0.7555,0.7663,1.3,1.34,,,,1
+2026-12-07,C1,Serie A,I1,12:30,Venezia,Sassuolo,,dc_12,resultado,dc_12,0.7632,0.7604,1.32,1.35,,0.7278,0.0326,
+2026-12-07,C2,Serie A,I1,14:45,Fiorentina,Cagliari,,dc_12,resultado,dc_12,0.7672,0.7645,1.31,1.35,,0.7628,0.0017,
+2026-12-07,C3,LaLiga,SP1,15:00,Sevilla,Malaga,,goles_menos_3.5,goles,goles_menos,0.7502,0.7484,1.34,1.38,,,,
+2026-12-07,C4,Serie A,I1,12:30,Venezia,Sassuolo,,corners_menos_11.5,corners,corners_menos,0.7635,0.7478,1.34,1.38,,,,
+2026-12-07,C5,Serie A,I1,14:45,Fiorentina,Cagliari,,corners_menos_11.5,corners,corners_menos,0.7579,0.7422,1.35,1.39,,,,
+2026-12-07,C6,LaLiga,SP1,15:00,Sevilla,Malaga,,corners_menos_11.5,corners,corners_menos,0.7453,0.7299,1.37,1.41,,,,

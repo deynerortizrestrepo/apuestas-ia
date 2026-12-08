@@ -1,0 +1,72 @@
+RESUMEN DEL DÍA 2026-12-07 (generado 2026-12-07 19:29 Bogotá)
+
+CANDIDATOS
+prob = probabilidad del modelo ya calibrada | cuota_justa = 1/prob | cuota_min = cuota mínima de tu casa para que valga la pena (justa + 3%) | cuota_ref = promedio de casas (solo 1X2 y 2.5 goles) | edge = prob − prob del mercado sin margen | fiab = qué tan bien predice el modelo ese tipo de mercado en el backtest
+
+id | hora | liga | partido | mercado | prob | cuota_justa | cuota_min | cuota_ref | edge | fiab
+C1 | 12:30 | Serie A | Venezia vs Sassuolo | Doble oportunidad 12 | 76% | 1.32 | 1.35 | - | +3.3% | baja
+C2 | 14:45 | Serie A | Fiorentina vs Cagliari | Doble oportunidad 12 | 76% | 1.31 | 1.35 | - | +0.2% | baja
+C3 | 15:00 | LaLiga | Sevilla vs Malaga | Goles: menos de 3.5 | 75% | 1.34 | 1.38 | - | - | media
+C4 | 12:30 | Serie A | Venezia vs Sassuolo | Córners: menos de 11.5 | 75% | 1.34 | 1.38 | - | - | baja
+C5 | 14:45 | Serie A | Fiorentina vs Cagliari | Córners: menos de 11.5 | 74% | 1.35 | 1.39 | - | - | baja
+C6 | 15:00 | LaLiga | Sevilla vs Malaga | Córners: menos de 11.5 | 73% | 1.37 | 1.41 | - | - | baja
+
+CONTEXTO DEL MODELO POR PARTIDO
+- Venezia vs Sassuolo (Serie A, 12:30 Bogotá) | goles esperados 1.53-1.33 (mezclado con cuotas) | córners esperados 9.3 | tarjetas esperadas 3.8
+- Fiorentina vs Cagliari (Serie A, 14:45 Bogotá) | goles esperados 1.65-1.12 (mezclado con cuotas) | córners esperados 9.3 | tarjetas esperadas 3.7
+- Sevilla vs Malaga (LaLiga, 15:00 Bogotá) | goles esperados 1.71-0.82 (mezclado con cuotas) | córners esperados 9.4 | tarjetas esperadas 4.8
+
+REGISTRAR LA COMBINADA (un clic): abre este enlace cambiando ids y cuotas, y pulsa 'Create'
+https://github.com/deynerortizrestrepo/apuestas-ia/issues/new?title=picks&body=2026-12-07,C1@1.30,C4@1.45
+
+RENDIMIENTO DEL MODELO EN PARTIDOS REALES (todas las predicciones de todos los partidos)
+  skill = mejora sobre la tasa histórica de cada mercado (>0 bien; compara con el backtest)
+  corners    partidos=  16 | Brier 0.241 | skill real -0.004 | skill backtest +0.008
+  goles      partidos=  16 | Brier 0.234 | skill real +0.007 | skill backtest +0.022
+  resultado  partidos=  16 | Brier 0.204 | skill real +0.088 | skill backtest +0.091
+  tarjetas   partidos=  16 | Brier 0.186 | skill real +0.106 | skill backtest +0.032
+  Modelo vs cuota de cierre (1X2 y 2.5 goles, n=80): Brier modelo 0.2257 vs mercado 0.2323 -> el modelo gana
+  Corrección de calibración (cómo queda un 75% del modelo): 1x2_empate 75%→77%, 1x2_local 75%→82%, 1x2_visitante 75%→81%, corners_menos 75%→73%, dc_1x 75%→78%, dc_x2 75%→80%
+
+CANDIDATAS (las que el resumen te mostró, las hayas elegido o no)
+  Total: n=25 | aciertos 76% | prob. media dicha 75% | Brier 0.173 (ref. 0.182; menor es mejor)
+  corners: n=6 | aciertos 67% | prob. media dicha 75% | Brier 0.229 (ref. 0.222; menor es mejor)
+  goles: n=4 | aciertos 75% | prob. media dicha 73% | Brier 0.155 (ref. 0.188; menor es mejor)
+  resultado: n=12 | aciertos 75% | prob. media dicha 76% | Brier 0.178 (ref. 0.188; menor es mejor)
+  tarjetas: n=3 | aciertos 100% | prob. media dicha 75% | Brier 0.063 (ref. 0.000; menor es mejor)
+  Calibración (de lo que el modelo dijo X%, cuánto pasó):
+    dijo 60%-70%: pasó 0% (n=1)
+    dijo 70%-80%: pasó 77% (n=22)
+    dijo 80%-90%: pasó 100% (n=2)
+  Fallos recientes con prob >= 75% (revisar si el contexto lo anticipaba):
+    2026-12-06 Lazio vs Atalanta: Doble oportunidad 12 (77%) árbitro=-
+    2026-12-06 Osasuna vs Elche: Córners: menos de 11.5 (75%) árbitro=-
+
+MIS COMBINADAS (paper trading, 1 unidad por combinada)
+  Patas elegidas: n=2 | aciertos 50% | prob. media 71%
+  Valor esperado medio por pata según el modelo: +7.8%
+  CLV automático (vs cierre sin margen) en 1 patas: -6.3% (0% positivas). Positivo sostenido = le ganas al mercado.
+  Combinadas resueltas: 1 | ganadas 0 | resultado -1.00 u. (ROI -100%) | el modelo esperaba +0.16 u.
+    2026-12-06: 2 patas, cuota 2.33, prob. modelo 50%, perdida
+
+
+BACKTEST (resumen; informe completo en registro/backtest.txt)
+BACKTEST DEL MODELO (Premier League, LaLiga, Serie A, Bundesliga, Ligue 1; temporadas 2526, 2627)
+   dijo 50%-60%   pasó 55%  (prob media 55%, n=5779)
+   dijo 60%-70%   pasó 65%  (prob media 65%, n=5164)
+   dijo 70%-80%   pasó 75%  (prob media 75%, n=5776)
+   dijo 80%-90%   pasó 84%  (prob media 84%, n=1892)
+   dijo 90%-100%  pasó 93%  (prob media 92%, n=125)
+   corners    n=  654 | prob media 75% | pasó 75%
+   goles      n=  336 | prob media 74% | pasó 76%
+   resultado  n=  902 | prob media 75% | pasó 74%
+   tarjetas   n=  450 | prob media 75% | pasó 73%
+   Combinadas de 5 patas: 71 días | el modelo esperaba ganar 24% | se ganaron 17%
+   1x2_empate         n= 1171 | Brier modelo 0.1812 | Brier cierre 0.1803 | gana el mercado
+   1x2_local          n= 1171 | Brier modelo 0.2126 | Brier cierre 0.2099 | gana el mercado
+   1x2_visitante      n= 1171 | Brier modelo 0.1895 | Brier cierre 0.1874 | gana el mercado
+   dc_12              n= 1171 | Brier modelo 0.1812 | Brier cierre 0.1803 | gana el mercado
+   dc_1x              n= 1171 | Brier modelo 0.1895 | Brier cierre 0.1874 | gana el mercado
+   dc_x2              n= 1171 | Brier modelo 0.2126 | Brier cierre 0.2099 | gana el mercado
+   goles_mas          n= 1171 | Brier modelo 0.2363 | Brier cierre 0.2337 | gana el mercado
+   goles_menos        n= 1171 | Brier modelo 0.2363 | Brier cierre 0.2337 | gana el mercado
