@@ -24,9 +24,9 @@ fecha,id,liga,div,hora,local,visitante,arbitro,mercado,familia,grupo,prob_modelo
 2026-12-06,C23,LaLiga,SP1,15:00,Ath Madrid,Betis,,corners_mas_7.5,corners,corners_mas,0.7471,0.7378,1.36,1.4,,,,1
 2026-12-06,C24,Serie A,I1,12:00,Juventus,Udinese,,corners_menos_11.5,corners,corners_menos,0.748,0.7349,1.36,1.4,,,,1
 2026-12-06,C25,Serie A,I1,12:00,Juventus,Udinese,,goles_mas_1.5,goles,goles_mas,0.7555,0.7663,1.3,1.34,,,,1
-2026-12-07,C1,Serie A,I1,12:30,Venezia,Sassuolo,,dc_12,resultado,dc_12,0.7632,0.7604,1.32,1.35,,0.7278,0.0326,
-2026-12-07,C2,Serie A,I1,14:45,Fiorentina,Cagliari,,dc_12,resultado,dc_12,0.7672,0.7645,1.31,1.35,,0.7628,0.0017,
-2026-12-07,C3,LaLiga,SP1,15:00,Sevilla,Malaga,,goles_menos_3.5,goles,goles_menos,0.7502,0.7484,1.34,1.38,,,,
-2026-12-07,C4,Serie A,I1,12:30,Venezia,Sassuolo,,corners_menos_11.5,corners,corners_menos,0.7635,0.7478,1.34,1.38,,,,
-2026-12-07,C5,Serie A,I1,14:45,Fiorentina,Cagliari,,corners_menos_11.5,corners,corners_menos,0.7579,0.7422,1.35,1.39,,,,
-2026-12-07,C6,LaLiga,SP1,15:00,Sevilla,Malaga,,corners_menos_11.5,corners,corners_menos,0.7453,0.7299,1.37,1.41,,,,
+2026-12-07,C1,Serie A,I1,12:30,Venezia,Sassuolo,,dc_12,resultado,dc_12,0.7632,0.7604,1.32,1.35,,0.7278,0.0326,1
+2026-12-07,C2,Serie A,I1,14:45,Fiorentina,Cagliari,,dc_12,resultado,dc_12,0.7672,0.7645,1.31,1.35,,0.7628,0.0017,1
+2026-12-07,C3,LaLiga,SP1,15:00,Sevilla,Malaga,,goles_menos_3.5,goles,goles_menos,0.7502,0.7484,1.34,1.38,,,,0
+2026-12-07,C4,Serie A,I1,12:30,Venezia,Sassuolo,,corners_menos_11.5,corners,corners_menos,0.7635,0.7478,1.34,1.38,,,,1
+2026-12-07,C5,Serie A,I1,14:45,Fiorentina,Cagliari,,corners_menos_11.5,corners,corners_menos,0.7579,0.7422,1.35,1.39,,,,1
+2026-12-07,C6,LaLiga,SP1,15:00,Sevilla,Malaga,,corners_menos_11.5,corners,corners_menos,0.7453,0.7299,1.37,1.41,,,,1

@@ -1,42 +1,25 @@
-RESUMEN DEL DÍA 2026-12-07 (generado 2026-12-07 19:29 Bogotá)
+RESUMEN DEL DÍA 2026-12-09 (generado 2026-12-08 06:53 Bogotá)
 
-CANDIDATOS
-prob = probabilidad del modelo ya calibrada | cuota_justa = 1/prob | cuota_min = cuota mínima de tu casa para que valga la pena (justa + 3%) | cuota_ref = promedio de casas (solo 1X2 y 2.5 goles) | edge = prob − prob del mercado sin margen | fiab = qué tan bien predice el modelo ese tipo de mercado en el backtest
-
-id | hora | liga | partido | mercado | prob | cuota_justa | cuota_min | cuota_ref | edge | fiab
-C1 | 12:30 | Serie A | Venezia vs Sassuolo | Doble oportunidad 12 | 76% | 1.32 | 1.35 | - | +3.3% | baja
-C2 | 14:45 | Serie A | Fiorentina vs Cagliari | Doble oportunidad 12 | 76% | 1.31 | 1.35 | - | +0.2% | baja
-C3 | 15:00 | LaLiga | Sevilla vs Malaga | Goles: menos de 3.5 | 75% | 1.34 | 1.38 | - | - | media
-C4 | 12:30 | Serie A | Venezia vs Sassuolo | Córners: menos de 11.5 | 75% | 1.34 | 1.38 | - | - | baja
-C5 | 14:45 | Serie A | Fiorentina vs Cagliari | Córners: menos de 11.5 | 74% | 1.35 | 1.39 | - | - | baja
-C6 | 15:00 | LaLiga | Sevilla vs Malaga | Córners: menos de 11.5 | 73% | 1.37 | 1.41 | - | - | baja
-
-CONTEXTO DEL MODELO POR PARTIDO
-- Venezia vs Sassuolo (Serie A, 12:30 Bogotá) | goles esperados 1.53-1.33 (mezclado con cuotas) | córners esperados 9.3 | tarjetas esperadas 3.8
-- Fiorentina vs Cagliari (Serie A, 14:45 Bogotá) | goles esperados 1.65-1.12 (mezclado con cuotas) | córners esperados 9.3 | tarjetas esperadas 3.7
-- Sevilla vs Malaga (LaLiga, 15:00 Bogotá) | goles esperados 1.71-0.82 (mezclado con cuotas) | córners esperados 9.4 | tarjetas esperadas 4.8
-
-REGISTRAR LA COMBINADA (un clic): abre este enlace cambiando ids y cuotas, y pulsa 'Create'
-https://github.com/deynerortizrestrepo/apuestas-ia/issues/new?title=picks&body=2026-12-07,C1@1.30,C4@1.45
+No hay partidos de las ligas seguidas en esta fecha, o ninguno tiene selecciones en el rango. Hoy no hay combinada.
 
 RENDIMIENTO DEL MODELO EN PARTIDOS REALES (todas las predicciones de todos los partidos)
   skill = mejora sobre la tasa histórica de cada mercado (>0 bien; compara con el backtest)
-  corners    partidos=  16 | Brier 0.241 | skill real -0.004 | skill backtest +0.008
-  goles      partidos=  16 | Brier 0.234 | skill real +0.007 | skill backtest +0.022
-  resultado  partidos=  16 | Brier 0.204 | skill real +0.088 | skill backtest +0.091
-  tarjetas   partidos=  16 | Brier 0.186 | skill real +0.106 | skill backtest +0.032
-  Modelo vs cuota de cierre (1X2 y 2.5 goles, n=80): Brier modelo 0.2257 vs mercado 0.2323 -> el modelo gana
-  Corrección de calibración (cómo queda un 75% del modelo): 1x2_empate 75%→77%, 1x2_local 75%→82%, 1x2_visitante 75%→81%, corners_menos 75%→73%, dc_1x 75%→78%, dc_x2 75%→80%
+  corners    partidos=  19 | Brier 0.233 | skill real -0.013 | skill backtest +0.008
+  goles      partidos=  19 | Brier 0.232 | skill real -0.008 | skill backtest +0.022
+  resultado  partidos=  19 | Brier 0.191 | skill real +0.107 | skill backtest +0.091
+  tarjetas   partidos=  19 | Brier 0.187 | skill real +0.091 | skill backtest +0.032
+  Modelo vs cuota de cierre (1X2 y 2.5 goles, n=95): Brier modelo 0.2159 vs mercado 0.2197 -> el modelo gana
+  Corrección de calibración (cómo queda un 75% del modelo): 1x2_empate 75%→77%, 1x2_local 75%→83%, 1x2_visitante 75%→81%, ambos_no 75%→74%, corners_menos 75%→73%, dc_1x 75%→78%, dc_x2 75%→80%, goles_mas 75%→76%
 
 CANDIDATAS (las que el resumen te mostró, las hayas elegido o no)
-  Total: n=25 | aciertos 76% | prob. media dicha 75% | Brier 0.173 (ref. 0.182; menor es mejor)
-  corners: n=6 | aciertos 67% | prob. media dicha 75% | Brier 0.229 (ref. 0.222; menor es mejor)
-  goles: n=4 | aciertos 75% | prob. media dicha 73% | Brier 0.155 (ref. 0.188; menor es mejor)
-  resultado: n=12 | aciertos 75% | prob. media dicha 76% | Brier 0.178 (ref. 0.188; menor es mejor)
+  Total: n=31 | aciertos 77% | prob. media dicha 75% | Brier 0.168 (ref. 0.175; menor es mejor)
+  corners: n=9 | aciertos 78% | prob. media dicha 74% | Brier 0.175 (ref. 0.173; menor es mejor)
+  goles: n=5 | aciertos 60% | prob. media dicha 73% | Brier 0.236 (ref. 0.240; menor es mejor)
+  resultado: n=14 | aciertos 79% | prob. media dicha 76% | Brier 0.161 (ref. 0.168; menor es mejor)
   tarjetas: n=3 | aciertos 100% | prob. media dicha 75% | Brier 0.063 (ref. 0.000; menor es mejor)
   Calibración (de lo que el modelo dijo X%, cuánto pasó):
     dijo 60%-70%: pasó 0% (n=1)
-    dijo 70%-80%: pasó 77% (n=22)
+    dijo 70%-80%: pasó 79% (n=28)
     dijo 80%-90%: pasó 100% (n=2)
   Fallos recientes con prob >= 75% (revisar si el contexto lo anticipaba):
     2026-12-06 Lazio vs Atalanta: Doble oportunidad 12 (77%) árbitro=-
