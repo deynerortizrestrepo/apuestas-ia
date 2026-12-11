@@ -1,6 +1,60 @@
-RESUMEN DEL DÍA 2026-12-10 (generado 2026-12-10 23:23 Bogotá)
+RESUMEN DEL DÍA 2026-12-12 (generado 2026-12-11 11:27 Bogotá)
 
-No hay partidos de las ligas seguidas en esta fecha, o ninguno tiene selecciones en el rango. Hoy no hay combinada.
+CANDIDATOS
+prob = probabilidad del modelo ya calibrada | cuota_justa = 1/prob | cuota_min = cuota mínima de tu casa para que valga la pena (justa + 3%) | cuota_ref = promedio de casas (solo 1X2 y 2.5 goles) | edge = prob − prob del mercado sin margen | fiab = qué tan bien predice el modelo ese tipo de mercado en el backtest
+
+id | hora | liga | partido | mercado | prob | cuota_justa | cuota_min | cuota_ref | edge | fiab
+C1 | 09:30 | Bundesliga | Paderborn vs Elversberg | Doble oportunidad 1X | 75% | 1.33 | 1.37 | - | +9.0% | alta
+C2 | 09:30 | Bundesliga | Stuttgart vs Union Berlin | Gana local | 72% | 1.39 | 1.43 | 1.38 | +4.3% | alta
+C3 | 09:00 | Serie A | Cagliari vs Venezia | Doble oportunidad 12 | 74% | 1.35 | 1.40 | - | +3.3% | baja
+C4 | 12:00 | Serie A | Lecce vs Sassuolo | Doble oportunidad 12 | 75% | 1.33 | 1.37 | - | +2.8% | baja
+C5 | 14:45 | Ligue 1 | Angers vs Strasbourg | Doble oportunidad 12 | 77% | 1.30 | 1.34 | - | +2.1% | baja
+C6 | 14:45 | Ligue 1 | Nice vs Lens | Doble oportunidad 12 | 76% | 1.32 | 1.36 | - | +1.8% | baja
+C7 | 14:45 | Ligue 1 | Le Havre vs Le Mans | Doble oportunidad 12 | 74% | 1.36 | 1.40 | - | +1.6% | baja
+C8 | 08:00 | LaLiga | Levante vs Alaves | Doble oportunidad 12 | 73% | 1.37 | 1.41 | - | +1.3% | baja
+C9 | 12:30 | Bundesliga | M'gladbach vs Ein Frankfurt | Doble oportunidad 12 | 77% | 1.30 | 1.34 | - | +1.1% | baja
+C10 | 09:30 | Bundesliga | Dortmund vs Augsburg | Goles: más de 2.5 | 69% | 1.44 | 1.48 | 1.37 | +1.1% | media
+C11 | 09:30 | Bundesliga | FC Koln vs RB Leipzig | Goles: más de 2.5 | 69% | 1.44 | 1.48 | 1.37 | +0.9% | media
+C12 | 12:30 | LaLiga | Malaga vs Barcelona | Goles: más de 2.5 | 79% | 1.27 | 1.30 | 1.2 | +0.9% | media
+C13 | 14:45 | Ligue 1 | Brest vs Troyes | Doble oportunidad 12 | 76% | 1.32 | 1.36 | - | +0.5% | baja
+C14 | 14:45 | Serie A | Como vs Bologna | Doble oportunidad 12 | 77% | 1.31 | 1.35 | - | +0.3% | baja
+C15 | 09:30 | Bundesliga | FC Koln vs RB Leipzig | Doble oportunidad 12 | 77% | 1.30 | 1.34 | - | +0.3% | baja
+C16 | 14:45 | Ligue 1 | Brest vs Troyes | Córners: menos de 11.5 | 75% | 1.33 | 1.37 | - | - | baja
+C17 | 15:00 | LaLiga | Betis vs Santander | Tarjetas: más de 3.5 | 75% | 1.33 | 1.37 | - | - | media
+C18 | 10:00 | Premier League | Ipswich vs Newcastle | Córners: más de 7.5 | 75% | 1.34 | 1.38 | - | - | baja
+C19 | 09:30 | Bundesliga | Stuttgart vs Union Berlin | Tarjetas: más de 2.5 | 75% | 1.34 | 1.38 | - | - | media
+C20 | 12:00 | Serie A | Lecce vs Sassuolo | Córners: menos de 11.5 | 75% | 1.33 | 1.37 | - | - | baja
+C21 | 10:15 | LaLiga | Villarreal vs Vallecano | Córners: más de 7.5 | 76% | 1.32 | 1.36 | - | - | baja
+C22 | 15:00 | LaLiga | Betis vs Santander | Córners: más de 7.5 | 74% | 1.35 | 1.39 | - | - | baja
+C23 | 14:45 | Serie A | Como vs Bologna | Goles: menos de 3.5 | 74% | 1.35 | 1.39 | - | - | media
+C24 | 14:45 | Ligue 1 | Le Havre vs Le Mans | Córners: menos de 11.5 | 76% | 1.32 | 1.36 | - | - | baja
+C25 | 14:45 | Ligue 1 | Angers vs Strasbourg | Córners: menos de 11.5 | 76% | 1.32 | 1.35 | - | - | baja
+
+CONTEXTO DEL MODELO POR PARTIDO
+- Dortmund vs Augsburg (Bundesliga, 09:30 Bogotá) | goles esperados 2.23-1.29 (mezclado con cuotas) | córners esperados 10.1 | tarjetas esperadas 3.3
+- FC Koln vs RB Leipzig (Bundesliga, 09:30 Bogotá) | goles esperados 1.64-1.88 (mezclado con cuotas) | córners esperados 10.0 | tarjetas esperadas 3.7
+- Paderborn vs Elversberg (Bundesliga, 09:30 Bogotá) | goles esperados 1.90-1.37 (mezclado con cuotas) | córners esperados 10.1 | tarjetas esperadas 3.1
+- Stuttgart vs Union Berlin (Bundesliga, 09:30 Bogotá) | goles esperados 2.30-1.03 (mezclado con cuotas) | córners esperados 10.0 | tarjetas esperadas 3.9
+- M'gladbach vs Ein Frankfurt (Bundesliga, 12:30 Bogotá) | goles esperados 1.69-1.78 (mezclado con cuotas) | córners esperados 9.7 | tarjetas esperadas 4.1
+- Fulham vs Brentford (Premier League, 10:00 Bogotá) | goles esperados 1.43-1.37 (mezclado con cuotas) | córners esperados 10.1 | tarjetas esperadas 4.5 | árbitro C Kavanagh, saca 0% menos tarjetas de lo esperado en 40 partidos; no se usa en el cálculo
+- Ipswich vs Newcastle (Premier League, 10:00 Bogotá) | goles esperados 1.32-1.52 (mezclado con cuotas) | córners esperados 9.8 | tarjetas esperadas 4.2 | árbitro P Bankes, saca 4% más tarjetas de lo esperado en 30 partidos; no se usa en el cálculo
+- Liverpool vs Leeds (Premier League, 10:00 Bogotá) | goles esperados 1.69-1.08 (mezclado con cuotas) | córners esperados 10.0 | tarjetas esperadas 3.5 | árbitro S Attwell, saca 16% más tarjetas de lo esperado en 33 partidos; no se usa en el cálculo
+- Man City vs Chelsea (Premier League, 12:30 Bogotá) | goles esperados 2.06-1.19 (mezclado con cuotas) | córners esperados 9.9 | tarjetas esperadas 4.1 | árbitro S Barrott, saca 11% menos tarjetas de lo esperado en 34 partidos; no se usa en el cálculo
+- Paris SG vs Paris FC (Ligue 1, 11:15 Bogotá) | goles esperados 2.06-0.95 (mezclado con cuotas) | córners esperados 9.6 | tarjetas esperadas 3.2
+- Angers vs Strasbourg (Ligue 1, 14:45 Bogotá) | goles esperados 1.29-1.86 (mezclado con cuotas) | córners esperados 9.1 | tarjetas esperadas 3.6
+- Brest vs Troyes (Ligue 1, 14:45 Bogotá) | goles esperados 1.72-0.97 (mezclado con cuotas) | córners esperados 9.2 | tarjetas esperadas 3.8
+- Le Havre vs Le Mans (Ligue 1, 14:45 Bogotá) | goles esperados 1.37-1.40 (mezclado con cuotas) | córners esperados 9.1 | tarjetas esperadas 4.3
+- Nice vs Lens (Ligue 1, 14:45 Bogotá) | goles esperados 1.52-1.63 (mezclado con cuotas) | córners esperados 9.8 | tarjetas esperadas 3.7
+- Cagliari vs Venezia (Serie A, 09:00 Bogotá) | goles esperados 1.32-1.15 (mezclado con cuotas) | córners esperados 9.4 | tarjetas esperadas 3.1
+- Lecce vs Sassuolo (Serie A, 12:00 Bogotá) | goles esperados 1.35-1.35 (mezclado con cuotas) | córners esperados 9.2 | tarjetas esperadas 4.0
+- Como vs Bologna (Serie A, 14:45 Bogotá) | goles esperados 1.65-0.91 (mezclado con cuotas) | córners esperados 8.9 | tarjetas esperadas 3.8
+- Levante vs Alaves (LaLiga, 08:00 Bogotá) | goles esperados 1.43-1.34 (mezclado con cuotas) | córners esperados 9.7 | tarjetas esperadas 4.6
+- Villarreal vs Vallecano (LaLiga, 10:15 Bogotá) | goles esperados 1.97-1.09 (mezclado con cuotas) | córners esperados 10.2 | tarjetas esperadas 4.6
+- Malaga vs Barcelona (LaLiga, 12:30 Bogotá) | goles esperados 1.05-3.08 (mezclado con cuotas) | córners esperados 9.9 | tarjetas esperadas 4.6
+- Betis vs Santander (LaLiga, 15:00 Bogotá) | goles esperados 2.38-1.32 (mezclado con cuotas) | córners esperados 10.0 | tarjetas esperadas 5.2
+
+REGISTRAR LA COMBINADA (un clic): abre este enlace cambiando ids y cuotas, y pulsa 'Create'
+https://github.com/deynerortizrestrepo/apuestas-ia/issues/new?title=picks&body=2026-12-12,C1@1.30,C4@1.45
 
 RENDIMIENTO DEL MODELO EN PARTIDOS REALES (todas las predicciones de todos los partidos)
   skill = mejora sobre la tasa histórica de cada mercado (>0 bien; compara con el backtest)
