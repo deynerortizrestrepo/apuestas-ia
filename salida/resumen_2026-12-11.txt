@@ -1,6 +1,26 @@
-RESUMEN DEL DÍA 2026-12-11 (generado 2026-12-10 10:25 Bogotá)
+RESUMEN DEL DÍA 2026-12-11 (generado 2026-12-11 23:09 Bogotá)
 
-No hay partidos de las ligas seguidas en esta fecha, o ninguno tiene selecciones en el rango. Hoy no hay combinada.
+CANDIDATOS
+prob = probabilidad del modelo ya calibrada | cuota_justa = 1/prob | cuota_min = cuota mínima de tu casa para que valga la pena (justa + 3%) | cuota_ref = promedio de casas (solo 1X2 y 2.5 goles) | edge = prob − prob del mercado sin margen | fiab = qué tan bien predice el modelo ese tipo de mercado en el backtest
+
+id | hora | liga | partido | mercado | prob | cuota_justa | cuota_min | cuota_ref | edge | fiab
+C1 | 14:30 | Bundesliga | Hamburg vs Schalke 04 | Doble oportunidad 1X | 75% | 1.34 | 1.38 | - | +5.5% | alta
+C2 | 14:45 | Serie A | Udinese vs Frosinone | Doble oportunidad 12 | 77% | 1.30 | 1.34 | - | +2.6% | baja
+C3 | 15:00 | LaLiga | Elche vs Sevilla | Doble oportunidad 12 | 74% | 1.36 | 1.40 | - | +0.4% | baja
+C4 | 14:30 | Bundesliga | Hamburg vs Schalke 04 | Tarjetas: más de 2.5 | 75% | 1.33 | 1.37 | - | - | media
+C5 | 14:45 | Ligue 1 | Auxerre vs Toulouse | Doble oportunidad X2 | 75% | 1.34 | 1.38 | - | -1.5% | alta
+C6 | 14:45 | Ligue 1 | Auxerre vs Toulouse | Goles: más de 1.5 | 76% | 1.32 | 1.36 | - | - | media
+C7 | 15:00 | LaLiga | Elche vs Sevilla | Córners: menos de 11.5 | 74% | 1.36 | 1.40 | - | - | baja
+C8 | 14:45 | Serie A | Udinese vs Frosinone | Córners: más de 7.5 | 72% | 1.39 | 1.43 | - | - | baja
+
+CONTEXTO DEL MODELO POR PARTIDO
+- Hamburg vs Schalke 04 (Bundesliga, 14:30 Bogotá) | goles esperados 1.75-1.29 (mezclado con cuotas) | córners esperados 9.9 | tarjetas esperadas 3.9
+- Auxerre vs Toulouse (Ligue 1, 14:45 Bogotá) | goles esperados 1.16-1.50 (mezclado con cuotas) | córners esperados 9.5 | tarjetas esperadas 4.1
+- Udinese vs Frosinone (Serie A, 14:45 Bogotá) | goles esperados 1.44-1.62 (mezclado con cuotas) | córners esperados 9.7 | tarjetas esperadas 3.6
+- Elche vs Sevilla (LaLiga, 15:00 Bogotá) | goles esperados 1.30-1.54 (mezclado con cuotas) | córners esperados 9.3 | tarjetas esperadas 5.0
+
+REGISTRAR LA COMBINADA (un clic): abre este enlace cambiando ids y cuotas, y pulsa 'Create'
+https://github.com/deynerortizrestrepo/apuestas-ia/issues/new?title=picks&body=2026-12-11,C1@1.30,C4@1.45
 
 RENDIMIENTO DEL MODELO EN PARTIDOS REALES (todas las predicciones de todos los partidos)
   skill = mejora sobre la tasa histórica de cada mercado (>0 bien; compara con el backtest)
