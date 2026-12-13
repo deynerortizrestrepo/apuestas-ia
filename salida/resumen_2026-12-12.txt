@@ -1,4 +1,4 @@
-RESUMEN DEL DÍA 2026-12-12 (generado 2026-12-11 11:27 Bogotá)
+RESUMEN DEL DÍA 2026-12-12 (generado 2026-12-12 21:50 Bogotá)
 
 CANDIDATOS
 prob = probabilidad del modelo ya calibrada | cuota_justa = 1/prob | cuota_min = cuota mínima de tu casa para que valga la pena (justa + 3%) | cuota_ref = promedio de casas (solo 1X2 y 2.5 goles) | edge = prob − prob del mercado sin margen | fiab = qué tan bien predice el modelo ese tipo de mercado en el backtest
