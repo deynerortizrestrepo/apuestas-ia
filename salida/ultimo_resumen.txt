@@ -1,26 +1,58 @@
-RESUMEN DEL DÍA 2026-12-14 (generado 2026-12-13 09:29 Bogotá)
+RESUMEN DEL DÍA 2026-12-13 (generado 2026-12-13 21:28 Bogotá)
 
 CANDIDATOS
 prob = probabilidad del modelo ya calibrada | cuota_justa = 1/prob | cuota_min = cuota mínima de tu casa para que valga la pena (justa + 3%) | cuota_ref = promedio de casas (solo 1X2 y 2.5 goles) | edge = prob − prob del mercado sin margen | fiab = qué tan bien predice el modelo ese tipo de mercado en el backtest
 
 id | hora | liga | partido | mercado | prob | cuota_justa | cuota_min | cuota_ref | edge | fiab
-C1 | 14:45 | Serie A | Juventus vs Monza | Gana local | 75% | 1.33 | 1.37 | 1.41 | +8.2% | alta
-C2 | 12:30 | Serie A | Atalanta vs Genoa | Doble oportunidad 12 | 77% | 1.30 | 1.34 | - | +1.7% | baja
-C3 | 15:00 | Premier League | Hull vs Tottenham | Goles: más de 1.5 | 75% | 1.34 | 1.38 | - | - | media
-C4 | 15:00 | Premier League | Hull vs Tottenham | Tarjetas: menos de 5.5 | 75% | 1.33 | 1.37 | - | - | media
-C5 | 14:45 | Serie A | Juventus vs Monza | Tarjetas: menos de 4.5 | 75% | 1.34 | 1.38 | - | - | media
-C6 | 15:00 | LaLiga | Espanol vs Celta | Córners: menos de 11.5 | 74% | 1.36 | 1.40 | - | - | baja
-C7 | 12:30 | Serie A | Atalanta vs Genoa | Córners: menos de 11.5 | 73% | 1.37 | 1.41 | - | - | baja
-C8 | 15:00 | LaLiga | Espanol vs Celta | Tarjetas: más de 3.5 | 73% | 1.37 | 1.41 | - | - | media
+C1 | 09:00 | Serie A | Inter vs Torino | Gana local | 80% | 1.24 | 1.28 | 1.23 | +4.1% | alta
+C2 | 06:30 | Serie A | Lazio vs Roma | Doble oportunidad 12 | 77% | 1.30 | 1.33 | - | +3.4% | baja
+C3 | 14:45 | Serie A | Napoli vs Milan | Doble oportunidad 12 | 75% | 1.34 | 1.38 | - | +2.4% | baja
+C4 | 11:15 | Ligue 1 | Rennes vs Monaco | Doble oportunidad 12 | 76% | 1.32 | 1.36 | - | +2.1% | baja
+C5 | 15:00 | LaLiga | Real Madrid vs Osasuna | Gana local | 86% | 1.17 | 1.20 | 1.12 | +2.0% | alta
+C6 | 09:00 | Ligue 1 | Lorient vs Lille | Doble oportunidad 12 | 72% | 1.40 | 1.44 | - | +1.7% | baja
+C7 | 10:15 | LaLiga | La Coruna vs Ath Bilbao | Doble oportunidad 12 | 74% | 1.35 | 1.40 | - | +1.7% | baja
+C8 | 11:30 | Bundesliga | Hoffenheim vs Bayern Munich | Doble oportunidad 12 | 79% | 1.26 | 1.30 | - | +1.1% | baja
+C9 | 14:45 | Ligue 1 | Lyon vs Marseille | Doble oportunidad 12 | 74% | 1.34 | 1.38 | - | +0.9% | baja
+C10 | 09:30 | Bundesliga | Mainz vs Freiburg | Doble oportunidad 12 | 74% | 1.36 | 1.40 | - | +0.6% | baja
+C11 | 12:30 | LaLiga | Sociedad vs Getafe | Doble oportunidad 12 | 75% | 1.33 | 1.37 | - | -2.5% | baja
+C12 | 11:30 | Premier League | Coventry vs Aston Villa | Córners: más de 7.5 | 75% | 1.34 | 1.38 | - | - | baja
+C13 | 09:00 | Ligue 1 | Lorient vs Lille | Córners: menos de 11.5 | 75% | 1.34 | 1.38 | - | - | baja
+C14 | 12:30 | LaLiga | Sociedad vs Getafe | Goles: más de 1.5 | 75% | 1.33 | 1.37 | - | - | media
+C15 | 09:00 | Premier League | Arsenal vs Bournemouth | Doble oportunidad 12 | 76% | 1.32 | 1.36 | - | -1.2% | baja
+C16 | 14:00 | Premier League | Crystal Palace vs Man United | Córners: más de 7.5 | 76% | 1.32 | 1.36 | - | - | baja
+C17 | 09:00 | Premier League | Arsenal vs Bournemouth | Tarjetas: menos de 5.5 | 74% | 1.35 | 1.39 | - | - | media
+C18 | 09:00 | Premier League | Sunderland vs Nott'm Forest | Doble oportunidad X2 | 74% | 1.35 | 1.39 | - | -0.1% | alta
+C19 | 09:00 | Premier League | Brighton vs Everton | Tarjetas: menos de 5.5 | 76% | 1.32 | 1.36 | - | - | media
+C20 | 14:00 | Premier League | Crystal Palace vs Man United | Tarjetas: más de 2.5 | 76% | 1.32 | 1.36 | - | - | media
+C21 | 14:45 | Serie A | Napoli vs Milan | Goles: menos de 3.5 | 74% | 1.35 | 1.39 | - | - | media
+C22 | 12:00 | Serie A | Parma vs Fiorentina | Tarjetas: más de 2.5 | 76% | 1.32 | 1.36 | - | - | media
+C23 | 09:00 | Premier League | Brighton vs Everton | Doble oportunidad 12 | 74% | 1.35 | 1.39 | - | -2.0% | baja
+C24 | 09:00 | Serie A | Inter vs Torino | Córners: menos de 11.5 | 76% | 1.31 | 1.35 | - | - | baja
+C25 | 10:15 | LaLiga | La Coruna vs Ath Bilbao | Tarjetas: más de 2.5 | 76% | 1.31 | 1.35 | - | - | media
 
 CONTEXTO DEL MODELO POR PARTIDO
-- Hull vs Tottenham (Premier League, 15:00 Bogotá) | goles esperados 1.11-1.45 (mezclado con cuotas) | córners esperados 9.7 | tarjetas esperadas 4.3 | árbitro T Harrington, saca 11% menos tarjetas de lo esperado en 17 partidos; no se usa en el cálculo
-- Atalanta vs Genoa (Serie A, 12:30 Bogotá) | goles esperados 1.71-1.10 (mezclado con cuotas) | córners esperados 9.4 | tarjetas esperadas 2.9
-- Juventus vs Monza (Serie A, 14:45 Bogotá) | goles esperados 2.16-0.84 (mezclado con cuotas) | córners esperados 9.3 | tarjetas esperadas 3.4
-- Espanol vs Celta (LaLiga, 15:00 Bogotá) | goles esperados 1.23-1.13 (mezclado con cuotas) | córners esperados 9.3 | tarjetas esperadas 5.0
+- Mainz vs Freiburg (Bundesliga, 09:30 Bogotá) | goles esperados 1.48-1.36 (mezclado con cuotas) | córners esperados 9.7 | tarjetas esperadas 3.5
+- Hoffenheim vs Bayern Munich (Bundesliga, 11:30 Bogotá) | goles esperados 1.41-2.23 (mezclado con cuotas) | córners esperados 10.2 | tarjetas esperadas 3.8
+- Werder Bremen vs Leverkusen (Bundesliga, 13:30 Bogotá) | goles esperados 1.67-1.85 (mezclado con cuotas) | córners esperados 9.5 | tarjetas esperadas 4.5
+- Arsenal vs Bournemouth (Premier League, 09:00 Bogotá) | goles esperados 1.89-0.97 (mezclado con cuotas) | córners esperados 9.9 | tarjetas esperadas 4.3 | árbitro A Madley, saca 7% menos tarjetas de lo esperado en 29 partidos; no se usa en el cálculo
+- Brighton vs Everton (Premier League, 09:00 Bogotá) | goles esperados 1.76-0.98 (mezclado con cuotas) | córners esperados 10.0 | tarjetas esperadas 4.2 | árbitro D England, saca 3% más tarjetas de lo esperado en 31 partidos; no se usa en el cálculo
+- Sunderland vs Nott'm Forest (Premier League, 09:00 Bogotá) | goles esperados 1.05-1.27 (mezclado con cuotas) | córners esperados 9.6 | tarjetas esperadas 4.4 | árbitro R Jones, saca 3% menos tarjetas de lo esperado en 26 partidos; no se usa en el cálculo
+- Coventry vs Aston Villa (Premier League, 11:30 Bogotá) | goles esperados 1.47-1.57 (mezclado con cuotas) | córners esperados 9.8 | tarjetas esperadas 3.7 | árbitro J Gillett, saca 4% menos tarjetas de lo esperado en 31 partidos; no se usa en el cálculo
+- Crystal Palace vs Man United (Premier League, 14:00 Bogotá) | goles esperados 1.41-1.67 (mezclado con cuotas) | córners esperados 9.8 | tarjetas esperadas 4.0 | árbitro S Hooper, saca 7% más tarjetas de lo esperado en 19 partidos; no se usa en el cálculo
+- Lorient vs Lille (Ligue 1, 09:00 Bogotá) | goles esperados 1.12-1.30 (mezclado con cuotas) | córners esperados 9.3 | tarjetas esperadas 4.4
+- Rennes vs Monaco (Ligue 1, 11:15 Bogotá) | goles esperados 1.71-1.40 (mezclado con cuotas) | córners esperados 9.6 | tarjetas esperadas 3.8
+- Lyon vs Marseille (Ligue 1, 14:45 Bogotá) | goles esperados 1.54-1.34 (mezclado con cuotas) | córners esperados 9.6 | tarjetas esperadas 4.1
+- Lazio vs Roma (Serie A, 06:30 Bogotá) | goles esperados 1.38-1.68 (mezclado con cuotas) | córners esperados 9.1 | tarjetas esperadas 4.3
+- Inter vs Torino (Serie A, 09:00 Bogotá) | goles esperados 2.49-0.88 (mezclado con cuotas) | córners esperados 9.1 | tarjetas esperadas 2.9
+- Parma vs Fiorentina (Serie A, 12:00 Bogotá) | goles esperados 1.07-1.67 (mezclado con cuotas) | córners esperados 8.8 | tarjetas esperadas 4.0
+- Napoli vs Milan (Serie A, 14:45 Bogotá) | goles esperados 1.38-1.19 (mezclado con cuotas) | córners esperados 9.1 | tarjetas esperadas 3.2
+- Ath Madrid vs Valencia (LaLiga, 08:00 Bogotá) | goles esperados 2.01-0.88 (mezclado con cuotas) | córners esperados 9.8 | tarjetas esperadas 4.2
+- La Coruna vs Ath Bilbao (LaLiga, 10:15 Bogotá) | goles esperados 1.37-1.53 (mezclado con cuotas) | córners esperados 9.9 | tarjetas esperadas 4.0
+- Sociedad vs Getafe (LaLiga, 12:30 Bogotá) | goles esperados 1.73-0.89 (mezclado con cuotas) | córners esperados 9.9 | tarjetas esperadas 5.5
+- Real Madrid vs Osasuna (LaLiga, 15:00 Bogotá) | goles esperados 2.79-0.80 (mezclado con cuotas) | córners esperados 9.8 | tarjetas esperadas 4.6
 
 REGISTRAR LA COMBINADA (un clic): abre este enlace cambiando ids y cuotas, y pulsa 'Create'
-https://github.com/deynerortizrestrepo/apuestas-ia/issues/new?title=picks&body=2026-12-14,C1@1.30,C4@1.45
+https://github.com/deynerortizrestrepo/apuestas-ia/issues/new?title=picks&body=2026-12-13,C1@1.30,C4@1.45
 
 RENDIMIENTO DEL MODELO EN PARTIDOS REALES (todas las predicciones de todos los partidos)
   skill = mejora sobre la tasa histórica de cada mercado (>0 bien; compara con el backtest)
