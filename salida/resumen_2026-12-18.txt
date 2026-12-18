@@ -1,6 +1,23 @@
-RESUMEN DEL DÍA 2026-12-18 (generado 2026-12-17 02:20 Bogotá)
+RESUMEN DEL DÍA 2026-12-18 (generado 2026-12-18 11:45 Bogotá)
 
-No hay partidos de las ligas seguidas en esta fecha, o ninguno tiene selecciones en el rango. Hoy no hay combinada.
+CANDIDATOS
+prob = probabilidad del modelo ya calibrada | cuota_justa = 1/prob | cuota_min = cuota mínima de tu casa para que valga la pena (justa + 3%) | cuota_ref = promedio de casas (solo 1X2 y 2.5 goles) | edge = prob − prob del mercado sin margen | fiab = qué tan bien predice el modelo ese tipo de mercado en el backtest
+
+id | hora | liga | partido | mercado | prob | cuota_justa | cuota_min | cuota_ref | edge | fiab
+C1 | 14:30 | Bundesliga | Bayern Munich vs Werder Bremen | Gana local | 79% | 1.27 | 1.31 | 1.32 | +7.6% | alta
+C2 | 12:30 | Serie A | Frosinone vs Lazio | Doble oportunidad 12 | 78% | 1.28 | 1.32 | - | +1.9% | baja
+C3 | 14:30 | Bundesliga | Bayern Munich vs Werder Bremen | Goles: más de 2.5 | 77% | 1.29 | 1.33 | 1.24 | +1.8% | media
+C4 | 14:45 | Serie A | Lecce vs Inter | Córners: menos de 11.5 | 76% | 1.31 | 1.35 | - | - | baja
+C5 | 14:45 | Serie A | Lecce vs Inter | Tarjetas: más de 2.5 | 74% | 1.36 | 1.40 | - | - | media
+C6 | 12:30 | Serie A | Frosinone vs Lazio | Tarjetas: más de 2.5 | 77% | 1.30 | 1.34 | - | - | media
+
+CONTEXTO DEL MODELO POR PARTIDO
+- Bayern Munich vs Werder Bremen (Bundesliga, 14:30 Bogotá) | goles esperados 2.83-1.13 (mezclado con cuotas) | córners esperados 10.4 | tarjetas esperadas 3.3
+- Frosinone vs Lazio (Serie A, 12:30 Bogotá) | goles esperados 1.62-1.73 (mezclado con cuotas) | córners esperados 9.5 | tarjetas esperadas 4.0
+- Lecce vs Inter (Serie A, 14:45 Bogotá) | goles esperados 0.90-2.25 (mezclado con cuotas) | córners esperados 9.1 | tarjetas esperadas 3.8
+
+REGISTRAR LA COMBINADA (un clic): abre este enlace cambiando ids y cuotas, y pulsa 'Create'
+https://github.com/deynerortizrestrepo/apuestas-ia/issues/new?title=picks&body=2026-12-18,C1@1.30,C4@1.45
 
 RENDIMIENTO DEL MODELO EN PARTIDOS REALES (todas las predicciones de todos los partidos)
   skill = mejora sobre la tasa histórica de cada mercado (>0 bien; compara con el backtest)
