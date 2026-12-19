@@ -1,23 +1,56 @@
-RESUMEN DEL DÍA 2026-12-18 (generado 2026-12-18 11:45 Bogotá)
+RESUMEN DEL DÍA 2026-12-20 (generado 2026-12-19 01:14 Bogotá)
 
 CANDIDATOS
 prob = probabilidad del modelo ya calibrada | cuota_justa = 1/prob | cuota_min = cuota mínima de tu casa para que valga la pena (justa + 3%) | cuota_ref = promedio de casas (solo 1X2 y 2.5 goles) | edge = prob − prob del mercado sin margen | fiab = qué tan bien predice el modelo ese tipo de mercado en el backtest
 
 id | hora | liga | partido | mercado | prob | cuota_justa | cuota_min | cuota_ref | edge | fiab
-C1 | 14:30 | Bundesliga | Bayern Munich vs Werder Bremen | Gana local | 79% | 1.27 | 1.31 | 1.32 | +7.6% | alta
-C2 | 12:30 | Serie A | Frosinone vs Lazio | Doble oportunidad 12 | 78% | 1.28 | 1.32 | - | +1.9% | baja
-C3 | 14:30 | Bundesliga | Bayern Munich vs Werder Bremen | Goles: más de 2.5 | 77% | 1.29 | 1.33 | 1.24 | +1.8% | media
-C4 | 14:45 | Serie A | Lecce vs Inter | Córners: menos de 11.5 | 76% | 1.31 | 1.35 | - | - | baja
-C5 | 14:45 | Serie A | Lecce vs Inter | Tarjetas: más de 2.5 | 74% | 1.36 | 1.40 | - | - | media
-C6 | 12:30 | Serie A | Frosinone vs Lazio | Tarjetas: más de 2.5 | 77% | 1.30 | 1.34 | - | - | media
+C1 | 09:30 | Bundesliga | Freiburg vs Stuttgart | Goles: más de 2.5 | 68% | 1.46 | 1.51 | 1.51 | +6.3% | media
+C2 | 09:00 | Serie A | Torino vs Cagliari | Doble oportunidad 12 | 75% | 1.33 | 1.37 | - | +4.1% | baja
+C3 | 12:00 | Serie A | Genoa vs Udinese | Doble oportunidad 12 | 73% | 1.36 | 1.40 | - | +4.1% | baja
+C4 | 09:00 | Serie A | Venezia vs Monza | Doble oportunidad 12 | 76% | 1.31 | 1.35 | - | +4.0% | baja
+C5 | 12:30 | LaLiga | Getafe vs Levante | Doble oportunidad 1X | 73% | 1.37 | 1.41 | - | +3.7% | alta
+C6 | 09:00 | Premier League | Sunderland vs Crystal Palace | Doble oportunidad 1X | 73% | 1.37 | 1.41 | - | +3.3% | alta
+C7 | 06:30 | Serie A | Fiorentina vs Bologna | Doble oportunidad 12 | 74% | 1.34 | 1.38 | - | +2.9% | baja
+C8 | 09:00 | Premier League | Nott'm Forest vs Everton | Doble oportunidad 1X | 74% | 1.34 | 1.38 | - | +2.0% | alta
+C9 | 09:00 | Premier League | Brighton vs Ipswich | Gana local | 73% | 1.36 | 1.40 | 1.3 | +1.2% | alta
+C10 | 14:45 | Serie A | Atalanta vs Napoli | Doble oportunidad 12 | 76% | 1.31 | 1.35 | - | +1.0% | baja
+C11 | 11:30 | Premier League | Arsenal vs Man United | Gana local | 70% | 1.44 | 1.48 | 1.36 | +0.6% | alta
+C12 | 09:30 | Bundesliga | Freiburg vs Stuttgart | Doble oportunidad 1X | 74% | 1.35 | 1.39 | - | +0.4% | alta
+C13 | 11:30 | Premier League | Arsenal vs Man United | Córners: más de 7.5 | 75% | 1.33 | 1.37 | - | - | baja
+C14 | 09:00 | Serie A | Venezia vs Monza | Tarjetas: más de 2.5 | 75% | 1.34 | 1.38 | - | - | media
+C15 | 13:30 | Bundesliga | Schalke 04 vs M'gladbach | Córners: más de 7.5 | 75% | 1.33 | 1.37 | - | - | baja
+C16 | 06:30 | Serie A | Fiorentina vs Bologna | Goles: más de 1.5 | 75% | 1.34 | 1.38 | - | - | media
+C17 | 11:30 | Bundesliga | Union Berlin vs Hoffenheim | Doble oportunidad 12 | 75% | 1.33 | 1.37 | - | -2.2% | baja
+C18 | 09:00 | Serie A | Torino vs Cagliari | Goles: más de 1.5 | 75% | 1.34 | 1.38 | - | - | media
+C19 | 09:00 | Premier League | Brighton vs Ipswich | Córners: más de 7.5 | 75% | 1.34 | 1.38 | - | - | baja
+C20 | 09:00 | Premier League | Sunderland vs Crystal Palace | Goles: menos de 3.5 | 76% | 1.32 | 1.36 | - | - | media
+C21 | 09:00 | Premier League | Nott'm Forest vs Everton | Tarjetas: menos de 4.5 | 76% | 1.32 | 1.36 | - | - | media
+C22 | 08:00 | LaLiga | Vallecano vs Malaga | Córners: más de 7.5 | 76% | 1.32 | 1.36 | - | - | baja
+C23 | 15:00 | LaLiga | La Coruna vs Real Madrid | Córners: más de 7.5 | 74% | 1.34 | 1.38 | - | - | baja
+C24 | 10:15 | LaLiga | Celta vs Ath Madrid | Doble oportunidad X2 | 76% | 1.32 | 1.36 | - | -0.6% | alta
+C25 | 13:30 | Bundesliga | Schalke 04 vs M'gladbach | Doble oportunidad 12 | 74% | 1.35 | 1.39 | - | -0.7% | baja
 
 CONTEXTO DEL MODELO POR PARTIDO
-- Bayern Munich vs Werder Bremen (Bundesliga, 14:30 Bogotá) | goles esperados 2.83-1.13 (mezclado con cuotas) | córners esperados 10.4 | tarjetas esperadas 3.3
-- Frosinone vs Lazio (Serie A, 12:30 Bogotá) | goles esperados 1.62-1.73 (mezclado con cuotas) | córners esperados 9.5 | tarjetas esperadas 4.0
-- Lecce vs Inter (Serie A, 14:45 Bogotá) | goles esperados 0.90-2.25 (mezclado con cuotas) | córners esperados 9.1 | tarjetas esperadas 3.8
+- Freiburg vs Stuttgart (Bundesliga, 09:30 Bogotá) | goles esperados 1.97-1.46 (mezclado con cuotas) | córners esperados 9.9 | tarjetas esperadas 3.6
+- Union Berlin vs Hoffenheim (Bundesliga, 11:30 Bogotá) | goles esperados 1.44-1.74 (mezclado con cuotas) | córners esperados 10.0 | tarjetas esperadas 4.4
+- Schalke 04 vs M'gladbach (Bundesliga, 13:30 Bogotá) | goles esperados 1.60-1.31 (mezclado con cuotas) | córners esperados 9.9 | tarjetas esperadas 3.7
+- Brighton vs Ipswich (Premier League, 09:00 Bogotá) | goles esperados 2.24-0.87 (mezclado con cuotas) | córners esperados 9.7 | tarjetas esperadas 4.4 | árbitro A Herczeg, saca 0% más tarjetas de lo esperado en 3 partidos; no se usa en el cálculo
+- Nott'm Forest vs Everton (Premier League, 09:00 Bogotá) | goles esperados 1.32-1.05 (mezclado con cuotas) | córners esperados 9.9 | tarjetas esperadas 3.4 | árbitro S Barrott, saca 9% menos tarjetas de lo esperado en 35 partidos; no se usa en el cálculo
+- Sunderland vs Crystal Palace (Premier League, 09:00 Bogotá) | goles esperados 1.38-1.13 (mezclado con cuotas) | córners esperados 9.7 | tarjetas esperadas 4.0 | árbitro A Madley, saca 9% menos tarjetas de lo esperado en 30 partidos; no se usa en el cálculo
+- Arsenal vs Man United (Premier League, 11:30 Bogotá) | goles esperados 2.18-0.95 (mezclado con cuotas) | córners esperados 9.8 | tarjetas esperadas 3.7 | árbitro J Gillett, saca 4% menos tarjetas de lo esperado en 32 partidos; no se usa en el cálculo
+- Fiorentina vs Bologna (Serie A, 06:30 Bogotá) | goles esperados 1.31-1.31 (mezclado con cuotas) | córners esperados 9.4 | tarjetas esperadas 4.0
+- Torino vs Cagliari (Serie A, 09:00 Bogotá) | goles esperados 1.51-1.10 (mezclado con cuotas) | córners esperados 9.1 | tarjetas esperadas 3.0
+- Venezia vs Monza (Serie A, 09:00 Bogotá) | goles esperados 1.55-1.37 (mezclado con cuotas) | córners esperados 9.1 | tarjetas esperadas 3.9
+- Genoa vs Udinese (Serie A, 12:00 Bogotá) | goles esperados 1.30-1.16 (mezclado con cuotas) | córners esperados 9.1 | tarjetas esperadas 3.7
+- Atalanta vs Napoli (Serie A, 14:45 Bogotá) | goles esperados 1.49-1.50 (mezclado con cuotas) | córners esperados 9.4 | tarjetas esperadas 2.9
+- Vallecano vs Malaga (LaLiga, 08:00 Bogotá) | goles esperados 1.92-0.94 (mezclado con cuotas) | córners esperados 10.2 | tarjetas esperadas 4.4
+- Celta vs Ath Madrid (LaLiga, 10:15 Bogotá) | goles esperados 1.16-1.54 (mezclado con cuotas) | córners esperados 9.4 | tarjetas esperadas 4.1
+- Alaves vs Elche (LaLiga, 12:30 Bogotá) | goles esperados 1.63-1.09 (mezclado con cuotas) | córners esperados 9.7 | tarjetas esperadas 4.9
+- Getafe vs Levante (LaLiga, 12:30 Bogotá) | goles esperados 1.26-1.04 (mezclado con cuotas) | córners esperados 9.5 | tarjetas esperadas 4.8
+- La Coruna vs Real Madrid (LaLiga, 15:00 Bogotá) | goles esperados 0.99-2.39 (mezclado con cuotas) | córners esperados 10.0 | tarjetas esperadas 4.6
 
 REGISTRAR LA COMBINADA (un clic): abre este enlace cambiando ids y cuotas, y pulsa 'Create'
-https://github.com/deynerortizrestrepo/apuestas-ia/issues/new?title=picks&body=2026-12-18,C1@1.30,C4@1.45
+https://github.com/deynerortizrestrepo/apuestas-ia/issues/new?title=picks&body=2026-12-20,C1@1.30,C4@1.45
 
 RENDIMIENTO DEL MODELO EN PARTIDOS REALES (todas las predicciones de todos los partidos)
   skill = mejora sobre la tasa histórica de cada mercado (>0 bien; compara con el backtest)

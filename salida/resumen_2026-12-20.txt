@@ -1,0 +1,113 @@
+RESUMEN DEL DÍA 2026-12-20 (generado 2026-12-19 01:14 Bogotá)
+
+CANDIDATOS
+prob = probabilidad del modelo ya calibrada | cuota_justa = 1/prob | cuota_min = cuota mínima de tu casa para que valga la pena (justa + 3%) | cuota_ref = promedio de casas (solo 1X2 y 2.5 goles) | edge = prob − prob del mercado sin margen | fiab = qué tan bien predice el modelo ese tipo de mercado en el backtest
+
+id | hora | liga | partido | mercado | prob | cuota_justa | cuota_min | cuota_ref | edge | fiab
+C1 | 09:30 | Bundesliga | Freiburg vs Stuttgart | Goles: más de 2.5 | 68% | 1.46 | 1.51 | 1.51 | +6.3% | media
+C2 | 09:00 | Serie A | Torino vs Cagliari | Doble oportunidad 12 | 75% | 1.33 | 1.37 | - | +4.1% | baja
+C3 | 12:00 | Serie A | Genoa vs Udinese | Doble oportunidad 12 | 73% | 1.36 | 1.40 | - | +4.1% | baja
+C4 | 09:00 | Serie A | Venezia vs Monza | Doble oportunidad 12 | 76% | 1.31 | 1.35 | - | +4.0% | baja
+C5 | 12:30 | LaLiga | Getafe vs Levante | Doble oportunidad 1X | 73% | 1.37 | 1.41 | - | +3.7% | alta
+C6 | 09:00 | Premier League | Sunderland vs Crystal Palace | Doble oportunidad 1X | 73% | 1.37 | 1.41 | - | +3.3% | alta
+C7 | 06:30 | Serie A | Fiorentina vs Bologna | Doble oportunidad 12 | 74% | 1.34 | 1.38 | - | +2.9% | baja
+C8 | 09:00 | Premier League | Nott'm Forest vs Everton | Doble oportunidad 1X | 74% | 1.34 | 1.38 | - | +2.0% | alta
+C9 | 09:00 | Premier League | Brighton vs Ipswich | Gana local | 73% | 1.36 | 1.40 | 1.3 | +1.2% | alta
+C10 | 14:45 | Serie A | Atalanta vs Napoli | Doble oportunidad 12 | 76% | 1.31 | 1.35 | - | +1.0% | baja
+C11 | 11:30 | Premier League | Arsenal vs Man United | Gana local | 70% | 1.44 | 1.48 | 1.36 | +0.6% | alta
+C12 | 09:30 | Bundesliga | Freiburg vs Stuttgart | Doble oportunidad 1X | 74% | 1.35 | 1.39 | - | +0.4% | alta
+C13 | 11:30 | Premier League | Arsenal vs Man United | Córners: más de 7.5 | 75% | 1.33 | 1.37 | - | - | baja
+C14 | 09:00 | Serie A | Venezia vs Monza | Tarjetas: más de 2.5 | 75% | 1.34 | 1.38 | - | - | media
+C15 | 13:30 | Bundesliga | Schalke 04 vs M'gladbach | Córners: más de 7.5 | 75% | 1.33 | 1.37 | - | - | baja
+C16 | 06:30 | Serie A | Fiorentina vs Bologna | Goles: más de 1.5 | 75% | 1.34 | 1.38 | - | - | media
+C17 | 11:30 | Bundesliga | Union Berlin vs Hoffenheim | Doble oportunidad 12 | 75% | 1.33 | 1.37 | - | -2.2% | baja
+C18 | 09:00 | Serie A | Torino vs Cagliari | Goles: más de 1.5 | 75% | 1.34 | 1.38 | - | - | media
+C19 | 09:00 | Premier League | Brighton vs Ipswich | Córners: más de 7.5 | 75% | 1.34 | 1.38 | - | - | baja
+C20 | 09:00 | Premier League | Sunderland vs Crystal Palace | Goles: menos de 3.5 | 76% | 1.32 | 1.36 | - | - | media
+C21 | 09:00 | Premier League | Nott'm Forest vs Everton | Tarjetas: menos de 4.5 | 76% | 1.32 | 1.36 | - | - | media
+C22 | 08:00 | LaLiga | Vallecano vs Malaga | Córners: más de 7.5 | 76% | 1.32 | 1.36 | - | - | baja
+C23 | 15:00 | LaLiga | La Coruna vs Real Madrid | Córners: más de 7.5 | 74% | 1.34 | 1.38 | - | - | baja
+C24 | 10:15 | LaLiga | Celta vs Ath Madrid | Doble oportunidad X2 | 76% | 1.32 | 1.36 | - | -0.6% | alta
+C25 | 13:30 | Bundesliga | Schalke 04 vs M'gladbach | Doble oportunidad 12 | 74% | 1.35 | 1.39 | - | -0.7% | baja
+
+CONTEXTO DEL MODELO POR PARTIDO
+- Freiburg vs Stuttgart (Bundesliga, 09:30 Bogotá) | goles esperados 1.97-1.46 (mezclado con cuotas) | córners esperados 9.9 | tarjetas esperadas 3.6
+- Union Berlin vs Hoffenheim (Bundesliga, 11:30 Bogotá) | goles esperados 1.44-1.74 (mezclado con cuotas) | córners esperados 10.0 | tarjetas esperadas 4.4
+- Schalke 04 vs M'gladbach (Bundesliga, 13:30 Bogotá) | goles esperados 1.60-1.31 (mezclado con cuotas) | córners esperados 9.9 | tarjetas esperadas 3.7
+- Brighton vs Ipswich (Premier League, 09:00 Bogotá) | goles esperados 2.24-0.87 (mezclado con cuotas) | córners esperados 9.7 | tarjetas esperadas 4.4 | árbitro A Herczeg, saca 0% más tarjetas de lo esperado en 3 partidos; no se usa en el cálculo
+- Nott'm Forest vs Everton (Premier League, 09:00 Bogotá) | goles esperados 1.32-1.05 (mezclado con cuotas) | córners esperados 9.9 | tarjetas esperadas 3.4 | árbitro S Barrott, saca 9% menos tarjetas de lo esperado en 35 partidos; no se usa en el cálculo
+- Sunderland vs Crystal Palace (Premier League, 09:00 Bogotá) | goles esperados 1.38-1.13 (mezclado con cuotas) | córners esperados 9.7 | tarjetas esperadas 4.0 | árbitro A Madley, saca 9% menos tarjetas de lo esperado en 30 partidos; no se usa en el cálculo
+- Arsenal vs Man United (Premier League, 11:30 Bogotá) | goles esperados 2.18-0.95 (mezclado con cuotas) | córners esperados 9.8 | tarjetas esperadas 3.7 | árbitro J Gillett, saca 4% menos tarjetas de lo esperado en 32 partidos; no se usa en el cálculo
+- Fiorentina vs Bologna (Serie A, 06:30 Bogotá) | goles esperados 1.31-1.31 (mezclado con cuotas) | córners esperados 9.4 | tarjetas esperadas 4.0
+- Torino vs Cagliari (Serie A, 09:00 Bogotá) | goles esperados 1.51-1.10 (mezclado con cuotas) | córners esperados 9.1 | tarjetas esperadas 3.0
+- Venezia vs Monza (Serie A, 09:00 Bogotá) | goles esperados 1.55-1.37 (mezclado con cuotas) | córners esperados 9.1 | tarjetas esperadas 3.9
+- Genoa vs Udinese (Serie A, 12:00 Bogotá) | goles esperados 1.30-1.16 (mezclado con cuotas) | córners esperados 9.1 | tarjetas esperadas 3.7
+- Atalanta vs Napoli (Serie A, 14:45 Bogotá) | goles esperados 1.49-1.50 (mezclado con cuotas) | córners esperados 9.4 | tarjetas esperadas 2.9
+- Vallecano vs Malaga (LaLiga, 08:00 Bogotá) | goles esperados 1.92-0.94 (mezclado con cuotas) | córners esperados 10.2 | tarjetas esperadas 4.4
+- Celta vs Ath Madrid (LaLiga, 10:15 Bogotá) | goles esperados 1.16-1.54 (mezclado con cuotas) | córners esperados 9.4 | tarjetas esperadas 4.1
+- Alaves vs Elche (LaLiga, 12:30 Bogotá) | goles esperados 1.63-1.09 (mezclado con cuotas) | córners esperados 9.7 | tarjetas esperadas 4.9
+- Getafe vs Levante (LaLiga, 12:30 Bogotá) | goles esperados 1.26-1.04 (mezclado con cuotas) | córners esperados 9.5 | tarjetas esperadas 4.8
+- La Coruna vs Real Madrid (LaLiga, 15:00 Bogotá) | goles esperados 0.99-2.39 (mezclado con cuotas) | córners esperados 10.0 | tarjetas esperadas 4.6
+
+REGISTRAR LA COMBINADA (un clic): abre este enlace cambiando ids y cuotas, y pulsa 'Create'
+https://github.com/deynerortizrestrepo/apuestas-ia/issues/new?title=picks&body=2026-12-20,C1@1.30,C4@1.45
+
+RENDIMIENTO DEL MODELO EN PARTIDOS REALES (todas las predicciones de todos los partidos)
+  skill = mejora sobre la tasa histórica de cada mercado (>0 bien; compara con el backtest)
+  corners    partidos=  67 | Brier 0.228 | skill real +0.007 | skill backtest +0.008
+  goles      partidos=  67 | Brier 0.204 | skill real +0.069 | skill backtest +0.022
+  resultado  partidos=  67 | Brier 0.213 | skill real +0.022 | skill backtest +0.091
+  tarjetas   partidos=  67 | Brier 0.197 | skill real +0.056 | skill backtest +0.032
+  Modelo vs cuota de cierre (1X2 y 2.5 goles, n=335): Brier modelo 0.2168 vs mercado 0.2169 -> el modelo gana
+  Corrección de calibración (cómo queda un 75% del modelo): 1x2_empate 75%→78%, 1x2_local 75%→81%, 1x2_visitante 75%→80%, corners_menos 75%→73%, dc_1x 75%→78%, dc_x2 75%→79%, goles_mas 75%→77%
+
+CANDIDATAS (las que el resumen te mostró, las hayas elegido o no)
+  Total: n=97 | aciertos 76% | prob. media dicha 75% | Brier 0.179 (ref. 0.181; menor es mejor)
+  corners: n=24 | aciertos 75% | prob. media dicha 75% | Brier 0.190 (ref. 0.188; menor es mejor)
+  goles: n=13 | aciertos 85% | prob. media dicha 74% | Brier 0.133 (ref. 0.130; menor es mejor)
+  resultado: n=46 | aciertos 72% | prob. media dicha 76% | Brier 0.200 (ref. 0.203; menor es mejor)
+  tarjetas: n=14 | aciertos 86% | prob. media dicha 75% | Brier 0.134 (ref. 0.122; menor es mejor)
+  Calibración (de lo que el modelo dijo X%, cuánto pasó):
+    dijo 60%-70%: pasó 67% (n=3)
+    dijo 70%-80%: pasó 77% (n=90)
+    dijo 80%-90%: pasó 75% (n=4)
+  Fallos recientes con prob >= 75% (revisar si el contexto lo anticipaba):
+    2026-12-06 Osasuna vs Elche: Córners: menos de 11.5 (75%) árbitro=-
+    2026-12-12 Paderborn vs Elversberg: Doble oportunidad 1X (75%) árbitro=-
+    2026-12-12 M'gladbach vs Ein Frankfurt: Doble oportunidad 12 (77%) árbitro=-
+    2026-12-12 Betis vs Santander: Tarjetas: más de 3.5 (75%) árbitro=-
+    2026-12-12 Le Havre vs Le Mans: Córners: menos de 11.5 (76%) árbitro=-
+    2026-12-12 Angers vs Strasbourg: Córners: menos de 11.5 (76%) árbitro=-
+    2026-12-14 Juventus vs Monza: Gana local (75%) árbitro=-
+    2026-12-14 Hull vs Tottenham: Tarjetas: menos de 5.5 (75%) árbitro=T Harrington
+    2026-12-13 Inter vs Torino: Gana local (80%) árbitro=-
+    2026-12-13 Inter vs Torino: Córners: menos de 11.5 (76%) árbitro=-
+
+MIS COMBINADAS (paper trading, 1 unidad por combinada)
+  Patas elegidas: n=2 | aciertos 50% | prob. media 71%
+  Valor esperado medio por pata según el modelo: +7.8%
+  CLV automático (vs cierre sin margen) en 1 patas: -6.3% (0% positivas). Positivo sostenido = le ganas al mercado.
+  Combinadas resueltas: 1 | ganadas 0 | resultado -1.00 u. (ROI -100%) | el modelo esperaba +0.16 u.
+    2026-12-06: 2 patas, cuota 2.33, prob. modelo 50%, perdida
+
+
+BACKTEST (resumen; informe completo en registro/backtest.txt)
+BACKTEST DEL MODELO (Premier League, LaLiga, Serie A, Bundesliga, Ligue 1; temporadas 2526, 2627)
+   dijo 50%-60%   pasó 55%  (prob media 55%, n=5779)
+   dijo 60%-70%   pasó 65%  (prob media 65%, n=5164)
+   dijo 70%-80%   pasó 75%  (prob media 75%, n=5776)
+   dijo 80%-90%   pasó 84%  (prob media 84%, n=1892)
+   dijo 90%-100%  pasó 93%  (prob media 92%, n=125)
+   corners    n=  654 | prob media 75% | pasó 75%
+   goles      n=  336 | prob media 74% | pasó 76%
+   resultado  n=  902 | prob media 75% | pasó 74%
+   tarjetas   n=  450 | prob media 75% | pasó 73%
+   Combinadas de 5 patas: 71 días | el modelo esperaba ganar 24% | se ganaron 17%
+   1x2_empate         n= 1171 | Brier modelo 0.1812 | Brier cierre 0.1803 | gana el mercado
+   1x2_local          n= 1171 | Brier modelo 0.2126 | Brier cierre 0.2099 | gana el mercado
+   1x2_visitante      n= 1171 | Brier modelo 0.1895 | Brier cierre 0.1874 | gana el mercado
+   dc_12              n= 1171 | Brier modelo 0.1812 | Brier cierre 0.1803 | gana el mercado
+   dc_1x              n= 1171 | Brier modelo 0.1895 | Brier cierre 0.1874 | gana el mercado
+   dc_x2              n= 1171 | Brier modelo 0.2126 | Brier cierre 0.2099 | gana el mercado
+   goles_mas          n= 1171 | Brier modelo 0.2363 | Brier cierre 0.2337 | gana el mercado
+   goles_menos        n= 1171 | Brier modelo 0.2363 | Brier cierre 0.2337 | gana el mercado
