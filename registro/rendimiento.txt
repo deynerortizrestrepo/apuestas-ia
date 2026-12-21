@@ -18,7 +18,6 @@ CANDIDATAS (las que el resumen te mostró, las hayas elegido o no)
     dijo 70%-80%: pasó 77% (n=90)
     dijo 80%-90%: pasó 75% (n=4)
   Fallos recientes con prob >= 75% (revisar si el contexto lo anticipaba):
-    2026-12-06 Osasuna vs Elche: Córners: menos de 11.5 (75%) árbitro=-
     2026-12-12 Paderborn vs Elversberg: Doble oportunidad 1X (75%) árbitro=-
     2026-12-12 M'gladbach vs Ein Frankfurt: Doble oportunidad 12 (77%) árbitro=-
     2026-12-12 Betis vs Santander: Tarjetas: más de 3.5 (75%) árbitro=-
