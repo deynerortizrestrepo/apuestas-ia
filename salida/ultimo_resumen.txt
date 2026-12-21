@@ -1,6 +1,20 @@
-RESUMEN DEL DÍA 2026-12-22 (generado 2026-12-21 02:17 Bogotá)
+RESUMEN DEL DÍA 2026-12-21 (generado 2026-12-21 15:13 Bogotá)
 
-No hay partidos de las ligas seguidas en esta fecha, o ninguno tiene selecciones en el rango. Hoy no hay combinada.
+CANDIDATOS
+prob = probabilidad del modelo ya calibrada | cuota_justa = 1/prob | cuota_min = cuota mínima de tu casa para que valga la pena (justa + 3%) | cuota_ref = promedio de casas (solo 1X2 y 2.5 goles) | edge = prob − prob del mercado sin margen | fiab = qué tan bien predice el modelo ese tipo de mercado en el backtest
+
+id | hora | liga | partido | mercado | prob | cuota_justa | cuota_min | cuota_ref | edge | fiab
+C1 | 15:00 | LaLiga | Ath Bilbao vs Betis | Córners: más de 7.5 | 75% | 1.34 | 1.38 | - | - | baja
+C2 | 15:00 | LaLiga | Ath Bilbao vs Betis | Doble oportunidad 1X | 74% | 1.35 | 1.39 | - | -0.1% | alta
+C3 | 15:00 | Premier League | Chelsea vs Aston Villa | Doble oportunidad 12 | 74% | 1.35 | 1.39 | - | -1.2% | baja
+C4 | 15:00 | Premier League | Chelsea vs Aston Villa | Córners: más de 7.5 | 77% | 1.30 | 1.34 | - | - | baja
+
+CONTEXTO DEL MODELO POR PARTIDO
+- Chelsea vs Aston Villa (Premier League, 15:00 Bogotá) | goles esperados 1.74-1.46 (mezclado con cuotas) | córners esperados 10.0 | tarjetas esperadas 4.9 | árbitro J Brooks, saca 9% más tarjetas de lo esperado en 21 partidos; no se usa en el cálculo
+- Ath Bilbao vs Betis (LaLiga, 15:00 Bogotá) | goles esperados 1.63-1.24 (mezclado con cuotas) | córners esperados 10.1 | tarjetas esperadas 4.3
+
+REGISTRAR LA COMBINADA (un clic): abre este enlace cambiando ids y cuotas, y pulsa 'Create'
+https://github.com/deynerortizrestrepo/apuestas-ia/issues/new?title=picks&body=2026-12-21,C1@1.30,C4@1.45
 
 RENDIMIENTO DEL MODELO EN PARTIDOS REALES (todas las predicciones de todos los partidos)
   skill = mejora sobre la tasa histórica de cada mercado (>0 bien; compara con el backtest)

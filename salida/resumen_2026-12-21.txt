@@ -1,4 +1,4 @@
-RESUMEN DEL DÍA 2026-12-21 (generado 2026-12-20 01:22 Bogotá)
+RESUMEN DEL DÍA 2026-12-21 (generado 2026-12-21 15:13 Bogotá)
 
 CANDIDATOS
 prob = probabilidad del modelo ya calibrada | cuota_justa = 1/prob | cuota_min = cuota mínima de tu casa para que valga la pena (justa + 3%) | cuota_ref = promedio de casas (solo 1X2 y 2.5 goles) | edge = prob − prob del mercado sin margen | fiab = qué tan bien predice el modelo ese tipo de mercado en el backtest
@@ -36,7 +36,6 @@ CANDIDATAS (las que el resumen te mostró, las hayas elegido o no)
     dijo 70%-80%: pasó 77% (n=90)
     dijo 80%-90%: pasó 75% (n=4)
   Fallos recientes con prob >= 75% (revisar si el contexto lo anticipaba):
-    2026-12-06 Osasuna vs Elche: Córners: menos de 11.5 (75%) árbitro=-
     2026-12-12 Paderborn vs Elversberg: Doble oportunidad 1X (75%) árbitro=-
     2026-12-12 M'gladbach vs Ein Frankfurt: Doble oportunidad 12 (77%) árbitro=-
     2026-12-12 Betis vs Santander: Tarjetas: más de 3.5 (75%) árbitro=-
