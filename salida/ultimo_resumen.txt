@@ -1,6 +1,35 @@
-RESUMEN DEL DÍA 2026-12-24 (generado 2026-12-24 12:42 Bogotá)
+RESUMEN DEL DÍA 2026-12-26 (generado 2026-12-25 02:41 Bogotá)
 
-No hay partidos de las ligas seguidas en esta fecha, o ninguno tiene selecciones en el rango. Hoy no hay combinada.
+CANDIDATOS
+prob = probabilidad del modelo ya calibrada | cuota_justa = 1/prob | cuota_min = cuota mínima de tu casa para que valga la pena (justa + 3%) | cuota_ref = promedio de casas (solo 1X2 y 2.5 goles) | edge = prob − prob del mercado sin margen | fiab = qué tan bien predice el modelo ese tipo de mercado en el backtest
+
+id | hora | liga | partido | mercado | prob | cuota_justa | cuota_min | cuota_ref | edge | fiab
+C1 | 07:30 | Premier League | Aston Villa vs Leeds | Doble oportunidad 1X | 74% | 1.35 | 1.39 | - | +3.5% | alta
+C2 | 15:00 | Premier League | Newcastle vs Man City | Doble oportunidad 12 | 75% | 1.34 | 1.38 | - | -1.6% | baja
+C3 | 10:00 | Premier League | Everton vs Sunderland | Córners: más de 7.5 | 75% | 1.34 | 1.38 | - | - | baja
+C4 | 07:30 | Premier League | Aston Villa vs Leeds | Córners: más de 7.5 | 76% | 1.32 | 1.36 | - | - | baja
+C5 | 15:00 | Premier League | Newcastle vs Man City | Tarjetas: más de 3.5 | 76% | 1.32 | 1.36 | - | - | media
+C6 | 10:00 | Premier League | Ipswich vs Brentford | Córners: más de 7.5 | 76% | 1.32 | 1.36 | - | - | baja
+C7 | 10:00 | Premier League | Fulham vs Brighton | Tarjetas: menos de 5.5 | 76% | 1.31 | 1.35 | - | - | media
+C8 | 10:00 | Premier League | Fulham vs Brighton | Doble oportunidad X2 | 74% | 1.36 | 1.40 | - | -2.2% | alta
+C9 | 10:00 | Premier League | Everton vs Sunderland | Tarjetas: más de 2.5 | 77% | 1.31 | 1.35 | - | - | media
+C10 | 12:30 | Premier League | Hull vs Liverpool | Córners: más de 7.5 | 77% | 1.30 | 1.34 | - | - | baja
+C11 | 10:00 | Premier League | Ipswich vs Brentford | Doble oportunidad X2 | 77% | 1.29 | 1.33 | - | -1.7% | alta
+C12 | 10:00 | Premier League | Tottenham vs Bournemouth | Doble oportunidad 12 | 73% | 1.38 | 1.42 | - | -0.6% | baja
+C13 | 10:00 | Premier League | Tottenham vs Bournemouth | Tarjetas: menos de 5.5 | 72% | 1.39 | 1.43 | - | - | media
+C14 | 12:30 | Premier League | Hull vs Liverpool | Tarjetas: más de 3.5 | 68% | 1.46 | 1.50 | - | - | media
+
+CONTEXTO DEL MODELO POR PARTIDO
+- Aston Villa vs Leeds (Premier League, 07:30 Bogotá) | goles esperados 1.53-1.19 (mezclado con cuotas) | córners esperados 9.8 | tarjetas esperadas 4.1 | árbitro R Jones, saca 3% menos tarjetas de lo esperado en 27 partidos; no se usa en el cálculo
+- Everton vs Sunderland (Premier League, 10:00 Bogotá) | goles esperados 1.57-1.03 (mezclado con cuotas) | córners esperados 9.7 | tarjetas esperadas 3.9 | árbitro T Harrington, saca 9% menos tarjetas de lo esperado en 18 partidos; no se usa en el cálculo
+- Fulham vs Brighton (Premier League, 10:00 Bogotá) | goles esperados 1.22-1.48 (mezclado con cuotas) | córners esperados 10.0 | tarjetas esperadas 4.1 | árbitro T Kirk, saca 2% menos tarjetas de lo esperado en 8 partidos; no se usa en el cálculo
+- Ipswich vs Brentford (Premier League, 10:00 Bogotá) | goles esperados 1.24-1.70 (mezclado con cuotas) | córners esperados 9.8 | tarjetas esperadas 4.5 | árbitro C Pawson, saca 18% menos tarjetas de lo esperado en 29 partidos; no se usa en el cálculo
+- Tottenham vs Bournemouth (Premier League, 10:00 Bogotá) | goles esperados 1.56-1.36 (mezclado con cuotas) | córners esperados 10.4 | tarjetas esperadas 4.4 | árbitro S Barrott, saca 9% menos tarjetas de lo esperado en 36 partidos; no se usa en el cálculo
+- Hull vs Liverpool (Premier League, 12:30 Bogotá) | goles esperados 1.25-1.75 (mezclado con cuotas) | córners esperados 10.0 | tarjetas esperadas 4.6 | árbitro D England, saca 2% más tarjetas de lo esperado en 32 partidos; no se usa en el cálculo
+- Newcastle vs Man City (Premier League, 15:00 Bogotá) | goles esperados 1.30-1.83 (mezclado con cuotas) | córners esperados 10.2 | tarjetas esperadas 5.1 | árbitro S Attwell, saca 14% más tarjetas de lo esperado en 34 partidos; no se usa en el cálculo
+
+REGISTRAR LA COMBINADA (un clic): abre este enlace cambiando ids y cuotas, y pulsa 'Create'
+https://github.com/deynerortizrestrepo/apuestas-ia/issues/new?title=picks&body=2026-12-26,C1@1.30,C4@1.45
 
 RENDIMIENTO DEL MODELO EN PARTIDOS REALES (todas las predicciones de todos los partidos)
   skill = mejora sobre la tasa histórica de cada mercado (>0 bien; compara con el backtest)

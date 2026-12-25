@@ -156,3 +156,17 @@ fecha,id,liga,div,hora,local,visitante,arbitro,mercado,familia,grupo,prob_modelo
 2026-12-21,C2,LaLiga,SP1,15:00,Ath Bilbao,Betis,,dc_1x,resultado,dc_1x,0.7175,0.7426,1.35,1.39,,0.7431,-0.0005,1
 2026-12-21,C3,Premier League,E0,15:00,Chelsea,Aston Villa,J Brooks,dc_12,resultado,dc_12,0.7455,0.7396,1.35,1.39,,0.7519,-0.0123,1
 2026-12-21,C4,Premier League,E0,15:00,Chelsea,Aston Villa,J Brooks,corners_mas_7.5,corners,corners_mas,0.7757,0.7705,1.3,1.34,,,,1
+2026-12-26,C1,Premier League,E0,07:30,Aston Villa,Leeds,R Jones,dc_1x,resultado,dc_1x,0.7167,0.7414,1.35,1.39,,0.7067,0.0347,
+2026-12-26,C2,Premier League,E0,15:00,Newcastle,Man City,S Attwell,dc_12,resultado,dc_12,0.7482,0.7462,1.34,1.38,,0.7619,-0.0157,
+2026-12-26,C3,Premier League,E0,10:00,Everton,Sunderland,T Harrington,corners_mas_7.5,corners,corners_mas,0.7463,0.7459,1.34,1.38,,,,
+2026-12-26,C4,Premier League,E0,07:30,Aston Villa,Leeds,R Jones,corners_mas_7.5,corners,corners_mas,0.7566,0.7557,1.32,1.36,,,,
+2026-12-26,C5,Premier League,E0,15:00,Newcastle,Man City,S Attwell,tarjetas_mas_3.5,tarjetas,tarjetas_mas,0.7443,0.7559,1.32,1.36,,,,
+2026-12-26,C6,Premier League,E0,10:00,Ipswich,Brentford,C Pawson,corners_mas_7.5,corners,corners_mas,0.7574,0.7564,1.32,1.36,,,,
+2026-12-26,C7,Premier League,E0,10:00,Fulham,Brighton,T Kirk,tarjetas_menos_5.5,tarjetas,tarjetas_menos,0.7635,0.7608,1.31,1.35,,,,
+2026-12-26,C8,Premier League,E0,10:00,Fulham,Brighton,T Kirk,dc_x2,resultado,dc_x2,0.7016,0.7361,1.36,1.4,,0.7582,-0.0221,
+2026-12-26,C9,Premier League,E0,10:00,Everton,Sunderland,T Harrington,tarjetas_mas_2.5,tarjetas,tarjetas_mas,0.7539,0.7654,1.31,1.35,,,,
+2026-12-26,C10,Premier League,E0,12:30,Hull,Liverpool,D England,corners_mas_7.5,corners,corners_mas,0.7698,0.7682,1.3,1.34,,,,
+2026-12-26,C11,Premier League,E0,10:00,Ipswich,Brentford,C Pawson,dc_x2,resultado,dc_x2,0.7321,0.7725,1.29,1.33,,0.7898,-0.0173,
+2026-12-26,C12,Premier League,E0,10:00,Tottenham,Bournemouth,S Barrott,dc_12,resultado,dc_12,0.7295,0.7263,1.38,1.42,,0.7323,-0.006,
+2026-12-26,C13,Premier League,E0,10:00,Tottenham,Bournemouth,S Barrott,tarjetas_menos_5.5,tarjetas,tarjetas_menos,0.7222,0.7182,1.39,1.43,,,,
+2026-12-26,C14,Premier League,E0,12:30,Hull,Liverpool,D England,tarjetas_mas_3.5,tarjetas,tarjetas_mas,0.6725,0.6845,1.46,1.5,,,,
