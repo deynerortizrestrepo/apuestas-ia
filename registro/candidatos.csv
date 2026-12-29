@@ -176,3 +176,9 @@ fecha,id,liga,div,hora,local,visitante,arbitro,mercado,familia,grupo,prob_modelo
 2026-12-27,C4,Premier League,E0,09:00,Coventry,Chelsea,F Hallam,dc_12,resultado,dc_12,0.753,0.7513,1.33,1.37,,0.7799,-0.0286,1
 2026-12-27,C5,Premier League,E0,14:00,Crystal Palace,Arsenal,P Tierney,tarjetas_menos_5.5,tarjetas,tarjetas_menos,0.762,0.7593,1.32,1.36,,,,1
 2026-12-27,C6,Premier League,E0,14:00,Crystal Palace,Arsenal,P Tierney,corners_mas_7.5,corners,corners_mas,0.7359,0.7359,1.36,1.4,,,,1
+2026-12-29,C1,Premier League,E0,14:30,Hull,Leeds,T Bramall,dc_1x,resultado,dc_1x,0.6021,0.6026,1.66,1.71,,0.4732,0.1294,
+2026-12-29,C2,Premier League,E0,15:15,Everton,Man City,C Kavanagh,dc_x2,resultado,dc_x2,0.7785,0.8271,1.21,1.25,,0.8134,0.0137,
+2026-12-29,C3,Premier League,E0,14:30,Tottenham,Brighton,J Gillett,dc_x2,resultado,dc_x2,0.6805,0.7115,1.41,1.45,,0.6996,0.0119,
+2026-12-29,C4,Premier League,E0,14:30,Hull,Leeds,T Bramall,tarjetas_mas_2.5,tarjetas,tarjetas_mas,0.7346,0.7462,1.34,1.38,,,,
+2026-12-29,C5,Premier League,E0,15:15,Everton,Man City,C Kavanagh,tarjetas_mas_2.5,tarjetas,tarjetas_mas,0.7557,0.767,1.3,1.34,,,,
+2026-12-29,C6,Premier League,E0,14:30,Tottenham,Brighton,J Gillett,tarjetas_menos_5.5,tarjetas,tarjetas_menos,0.7706,0.7678,1.3,1.34,,,,
