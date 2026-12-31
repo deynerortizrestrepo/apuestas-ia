@@ -1,29 +1,27 @@
-RESUMEN DEL DÍA 2027-01-01 (generado 2026-12-31 02:58 Bogotá)
+RESUMEN DEL DÍA 2026-12-31 (generado 2026-12-31 13:40 Bogotá)
 
 No hay partidos de las ligas seguidas en esta fecha, o ninguno tiene selecciones en el rango. Hoy no hay combinada.
 
 RENDIMIENTO DEL MODELO EN PARTIDOS REALES (todas las predicciones de todos los partidos)
   skill = mejora sobre la tasa histórica de cada mercado (>0 bien; compara con el backtest)
-  corners    partidos= 116 | Brier 0.221 | skill real +0.009 | skill backtest +0.008
-  goles      partidos= 116 | Brier 0.201 | skill real +0.055 | skill backtest +0.022
-  resultado  partidos= 116 | Brier 0.195 | skill real +0.092 | skill backtest +0.091
-  tarjetas   partidos= 116 | Brier 0.199 | skill real +0.050 | skill backtest +0.032
-  Modelo vs cuota de cierre (1X2 y 2.5 goles, n=580): Brier modelo 0.2078 vs mercado 0.2059 -> el mercado sabe más (normal)
-  Corrección de calibración (cómo queda un 75% del modelo): 1x2_empate 75%→77%, 1x2_local 75%→82%, 1x2_visitante 75%→81%, corners_menos 75%→73%, dc_1x 75%→78%, dc_x2 75%→80%, goles_mas 75%→77%, tarjetas_mas 75%→76%
+  corners    partidos= 126 | Brier 0.221 | skill real +0.005 | skill backtest +0.008
+  goles      partidos= 126 | Brier 0.203 | skill real +0.050 | skill backtest +0.022
+  resultado  partidos= 126 | Brier 0.193 | skill real +0.111 | skill backtest +0.091
+  tarjetas   partidos= 126 | Brier 0.200 | skill real +0.051 | skill backtest +0.032
+  Modelo vs cuota de cierre (1X2 y 2.5 goles, n=630): Brier modelo 0.2076 vs mercado 0.2055 -> el mercado sabe más (normal)
+  Corrección de calibración (cómo queda un 75% del modelo): 1x2_empate 75%→78%, 1x2_local 75%→83%, 1x2_visitante 75%→81%, corners_menos 75%→73%, dc_1x 75%→78%, dc_x2 75%→80%, goles_mas 75%→77%, tarjetas_mas 75%→76%
 
 CANDIDATAS (las que el resumen te mostró, las hayas elegido o no)
-  Total: n=177 | aciertos 76% | prob. media dicha 75% | Brier 0.182 (ref. 0.184; menor es mejor)
-  corners: n=42 | aciertos 79% | prob. media dicha 75% | Brier 0.172 (ref. 0.168; menor es mejor)
-  goles: n=25 | aciertos 72% | prob. media dicha 73% | Brier 0.193 (ref. 0.202; menor es mejor)
-  resultado: n=83 | aciertos 77% | prob. media dicha 76% | Brier 0.174 (ref. 0.177; menor es mejor)
-  tarjetas: n=27 | aciertos 70% | prob. media dicha 75% | Brier 0.213 (ref. 0.209; menor es mejor)
+  Total: n=197 | aciertos 75% | prob. media dicha 75% | Brier 0.184 (ref. 0.187; menor es mejor)
+  corners: n=44 | aciertos 80% | prob. media dicha 75% | Brier 0.167 (ref. 0.163; menor es mejor)
+  goles: n=26 | aciertos 73% | prob. media dicha 73% | Brier 0.189 (ref. 0.197; menor es mejor)
+  resultado: n=92 | aciertos 77% | prob. media dicha 75% | Brier 0.171 (ref. 0.176; menor es mejor)
+  tarjetas: n=35 | aciertos 66% | prob. media dicha 75% | Brier 0.237 (ref. 0.225; menor es mejor)
   Calibración (de lo que el modelo dijo X%, cuánto pasó):
-    dijo 60%-70%: pasó 60% (n=10)
-    dijo 70%-80%: pasó 76% (n=161)
-    dijo 80%-90%: pasó 83% (n=6)
+    dijo 60%-70%: pasó 55% (n=11)
+    dijo 70%-80%: pasó 76% (n=178)
+    dijo 80%-90%: pasó 88% (n=8)
   Fallos recientes con prob >= 75% (revisar si el contexto lo anticipaba):
-    2026-12-19 Elversberg vs Hamburg: Doble oportunidad 12 (78%) árbitro=-
-    2026-12-19 Leeds vs Fulham: Córners: más de 7.5 (76%) árbitro=P Bankes
     2026-12-19 Liverpool vs Tottenham: Tarjetas: menos de 5.5 (76%) árbitro=C Kavanagh
     2026-12-19 Augsburg vs Paderborn: Córners: más de 7.5 (77%) árbitro=-
     2026-12-20 Atalanta vs Napoli: Doble oportunidad 12 (76%) árbitro=-
@@ -32,6 +30,8 @@ CANDIDATAS (las que el resumen te mostró, las hayas elegido o no)
     2026-12-26 Newcastle vs Man City: Tarjetas: más de 3.5 (76%) árbitro=S Attwell
     2026-12-26 Ipswich vs Brentford: Córners: más de 7.5 (76%) árbitro=C Pawson
     2026-12-26 Fulham vs Brighton: Tarjetas: menos de 5.5 (76%) árbitro=T Kirk
+    2026-12-29 Everton vs Man City: Tarjetas: más de 2.5 (77%) árbitro=C Kavanagh
+    2026-12-29 Tottenham vs Brighton: Tarjetas: menos de 5.5 (77%) árbitro=J Gillett
 
 MIS COMBINADAS (paper trading, 1 unidad por combinada)
   Patas elegidas: n=2 | aciertos 50% | prob. media 71%

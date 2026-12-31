@@ -3711,323 +3711,323 @@ fecha,div,liga,hora,local,visitante,arbitro,mercado,grupo,familia,prob_modelo,pr
 2026-12-27,E0,Premier League,14:00,Crystal Palace,Arsenal,P Tierney,tarjetas_menos_4.5,tarjetas_menos,tarjetas,0.6005,0.593,,,,0
 2026-12-27,E0,Premier League,14:00,Crystal Palace,Arsenal,P Tierney,tarjetas_mas_5.5,tarjetas_mas,tarjetas,0.238,0.2407,,,,0
 2026-12-27,E0,Premier League,14:00,Crystal Palace,Arsenal,P Tierney,tarjetas_menos_5.5,tarjetas_menos,tarjetas,0.762,0.7593,,,,1
-2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,1x2_local,1x2_local,resultado,0.3081,0.2743,0.2068,4.56,,
-2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,1x2_empate,1x2_empate,resultado,0.294,0.2991,0.2664,3.54,,
-2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,1x2_visitante,1x2_visitante,resultado,0.3979,0.3974,0.5268,1.79,,
-2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,dc_1x,dc_1x,resultado,0.6021,0.6026,0.4732,,,
-2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,dc_x2,dc_x2,resultado,0.6919,0.7257,0.7932,,,
-2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,dc_12,dc_12,resultado,0.706,0.7009,0.7336,,,
-2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,ambos_si,ambos_si,goles,0.5371,0.5418,,,,
-2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,ambos_no,ambos_no,goles,0.4629,0.4582,,,,
-2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,goles_mas_1.5,goles_mas,goles,0.7431,0.7637,,,,
-2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,goles_menos_1.5,goles_menos,goles,0.2569,0.2363,,,,
-2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,goles_mas_2.5,goles_mas,goles,0.4756,0.4882,0.4654,2.01,,
-2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,goles_menos_2.5,goles_menos,goles,0.5244,0.5118,0.5346,1.75,,
-2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,goles_mas_3.5,goles_mas,goles,0.2589,0.2589,,,,
-2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,goles_menos_3.5,goles_menos,goles,0.7411,0.7411,,,,
-2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,corners_mas_7.5,corners_mas,corners,0.759,0.759,,,,
-2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,corners_menos_7.5,corners_menos,corners,0.241,0.241,,,,
-2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,corners_mas_8.5,corners_mas,corners,0.6415,0.647,,,,
-2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,corners_menos_8.5,corners_menos,corners,0.3585,0.353,,,,
-2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,corners_mas_9.5,corners_mas,corners,0.5138,0.5255,,,,
-2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,corners_menos_9.5,corners_menos,corners,0.4862,0.4745,,,,
-2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,corners_mas_10.5,corners_mas,corners,0.389,0.4054,,,,
-2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,corners_menos_10.5,corners_menos,corners,0.611,0.5946,,,,
-2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,corners_mas_11.5,corners_mas,corners,0.2781,0.2966,,,,
-2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,corners_menos_11.5,corners_menos,corners,0.7219,0.7034,,,,
-2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,tarjetas_mas_2.5,tarjetas_mas,tarjetas,0.7346,0.7462,,,,
-2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,tarjetas_menos_2.5,tarjetas_menos,tarjetas,0.2654,0.2538,,,,
-2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,tarjetas_mas_3.5,tarjetas_mas,tarjetas,0.531,0.5416,,,,
-2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,tarjetas_menos_3.5,tarjetas_menos,tarjetas,0.469,0.4584,,,,
-2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,tarjetas_mas_4.5,tarjetas_mas,tarjetas,0.3364,0.3424,,,,
-2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,tarjetas_menos_4.5,tarjetas_menos,tarjetas,0.6636,0.6576,,,,
-2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,tarjetas_mas_5.5,tarjetas_mas,tarjetas,0.1877,0.1894,,,,
-2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,tarjetas_menos_5.5,tarjetas_menos,tarjetas,0.8123,0.8106,,,,
-2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,1x2_local,1x2_local,resultado,0.3195,0.2885,0.3004,3.14,,
-2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,1x2_empate,1x2_empate,resultado,0.2874,0.2921,0.2766,3.41,,
-2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,1x2_visitante,1x2_visitante,resultado,0.3931,0.3914,0.423,2.23,,
-2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,dc_1x,dc_1x,resultado,0.6069,0.6086,0.577,,,
-2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,dc_x2,dc_x2,resultado,0.6805,0.7115,0.6996,,,
-2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,dc_12,dc_12,resultado,0.7126,0.7079,0.7234,,,
-2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,ambos_si,ambos_si,goles,0.5591,0.5634,,,,
-2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,ambos_no,ambos_no,goles,0.4409,0.4366,,,,
-2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,goles_mas_1.5,goles_mas,goles,0.7635,0.7839,,,,
-2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,goles_menos_1.5,goles_menos,goles,0.2365,0.2161,,,,
-2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,goles_mas_2.5,goles_mas,goles,0.5029,0.5169,0.5346,1.75,,
-2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,goles_menos_2.5,goles_menos,goles,0.4971,0.4831,0.4654,2.01,,
-2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,goles_mas_3.5,goles_mas,goles,0.2828,0.2842,,,,
-2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,goles_menos_3.5,goles_menos,goles,0.7172,0.7158,,,,
-2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,corners_mas_7.5,corners_mas,corners,0.7969,0.7954,,,,
-2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,corners_menos_7.5,corners_menos,corners,0.2031,0.2046,,,,
-2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,corners_mas_8.5,corners_mas,corners,0.6887,0.692,,,,
-2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,corners_menos_8.5,corners_menos,corners,0.3113,0.308,,,,
-2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,corners_mas_9.5,corners_mas,corners,0.5663,0.5755,,,,
-2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,corners_menos_9.5,corners_menos,corners,0.4337,0.4245,,,,
-2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,corners_mas_10.5,corners_mas,corners,0.4414,0.4561,,,,
-2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,corners_menos_10.5,corners_menos,corners,0.5586,0.5439,,,,
-2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,corners_mas_11.5,corners_mas,corners,0.3256,0.3436,,,,
-2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,corners_menos_11.5,corners_menos,corners,0.6744,0.6564,,,,
-2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,tarjetas_mas_2.5,tarjetas_mas,tarjetas,0.7751,0.7861,,,,
-2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,tarjetas_menos_2.5,tarjetas_menos,tarjetas,0.2249,0.2139,,,,
-2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,tarjetas_mas_3.5,tarjetas_mas,tarjetas,0.5843,0.5956,,,,
-2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,tarjetas_menos_3.5,tarjetas_menos,tarjetas,0.4157,0.4044,,,,
-2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,tarjetas_mas_4.5,tarjetas_mas,tarjetas,0.3891,0.3965,,,,
-2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,tarjetas_menos_4.5,tarjetas_menos,tarjetas,0.6109,0.6035,,,,
-2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,tarjetas_mas_5.5,tarjetas_mas,tarjetas,0.2294,0.2322,,,,
-2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,tarjetas_menos_5.5,tarjetas_menos,tarjetas,0.7706,0.7678,,,,
-2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,1x2_local,1x2_local,resultado,0.2215,0.1729,0.1866,5.04,,
-2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,1x2_empate,1x2_empate,resultado,0.2514,0.2537,0.2218,4.24,,
-2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,1x2_visitante,1x2_visitante,resultado,0.5271,0.557,0.5915,1.59,,
-2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,dc_1x,dc_1x,resultado,0.4729,0.443,0.4085,,,
-2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,dc_x2,dc_x2,resultado,0.7785,0.8271,0.8134,,,
-2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,dc_12,dc_12,resultado,0.7486,0.7463,0.7782,,,
-2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,ambos_si,ambos_si,goles,0.5909,0.5948,,,,
-2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,ambos_no,ambos_no,goles,0.4091,0.4052,,,,
-2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,goles_mas_1.5,goles_mas,goles,0.816,0.8352,,,,
-2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,goles_menos_1.5,goles_menos,goles,0.184,0.1648,,,,
-2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,goles_mas_2.5,goles_mas,goles,0.5806,0.5981,0.6036,1.55,,
-2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,goles_menos_2.5,goles_menos,goles,0.4194,0.4019,0.3964,2.36,,
-2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,goles_mas_3.5,goles_mas,goles,0.3566,0.3622,,,,
-2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,goles_menos_3.5,goles_menos,goles,0.6434,0.6378,,,,
-2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,corners_mas_7.5,corners_mas,corners,0.7812,0.7804,,,,
-2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,corners_menos_7.5,corners_menos,corners,0.2188,0.2196,,,,
-2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,corners_mas_8.5,corners_mas,corners,0.669,0.6732,,,,
-2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,corners_menos_8.5,corners_menos,corners,0.331,0.3268,,,,
-2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,corners_mas_9.5,corners_mas,corners,0.5441,0.5544,,,,
-2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,corners_menos_9.5,corners_menos,corners,0.4559,0.4456,,,,
-2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,corners_mas_10.5,corners_mas,corners,0.419,0.4345,,,,
-2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,corners_menos_10.5,corners_menos,corners,0.581,0.5655,,,,
-2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,corners_mas_11.5,corners_mas,corners,0.3051,0.3233,,,,
-2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,corners_menos_11.5,corners_menos,corners,0.6949,0.6767,,,,
-2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,tarjetas_mas_2.5,tarjetas_mas,tarjetas,0.7557,0.767,,,,
-2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,tarjetas_menos_2.5,tarjetas_menos,tarjetas,0.2443,0.233,,,,
-2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,tarjetas_mas_3.5,tarjetas_mas,tarjetas,0.5583,0.5692,,,,
-2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,tarjetas_menos_3.5,tarjetas_menos,tarjetas,0.4417,0.4308,,,,
-2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,tarjetas_mas_4.5,tarjetas_mas,tarjetas,0.3629,0.3696,,,,
-2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,tarjetas_menos_4.5,tarjetas_menos,tarjetas,0.6371,0.6304,,,,
-2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,tarjetas_mas_5.5,tarjetas_mas,tarjetas,0.2083,0.2106,,,,
-2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,tarjetas_menos_5.5,tarjetas_menos,tarjetas,0.7917,0.7894,,,,
-2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,1x2_local,1x2_local,resultado,0.2869,0.2484,0.2242,4.19,,
-2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,1x2_empate,1x2_empate,resultado,0.2646,0.2678,0.239,3.93,,
-2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,1x2_visitante,1x2_visitante,resultado,0.4485,0.46,0.5368,1.75,,
-2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,dc_1x,dc_1x,resultado,0.5515,0.54,0.4632,,,
-2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,dc_x2,dc_x2,resultado,0.7131,0.7516,0.7758,,,
-2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,dc_12,dc_12,resultado,0.7354,0.7322,0.761,,,
-2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,ambos_si,ambos_si,goles,0.6105,0.614,,,,
-2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,ambos_no,ambos_no,goles,0.3895,0.386,,,,
-2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,goles_mas_1.5,goles_mas,goles,0.8152,0.8344,,,,
-2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,goles_menos_1.5,goles_menos,goles,0.1848,0.1656,,,,
-2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,goles_mas_2.5,goles_mas,goles,0.5786,0.596,0.5943,1.57,,
-2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,goles_menos_2.5,goles_menos,goles,0.4214,0.404,0.4057,2.3,,
-2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,goles_mas_3.5,goles_mas,goles,0.3545,0.36,,,,
-2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,goles_menos_3.5,goles_menos,goles,0.6455,0.64,,,,
-2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,corners_mas_7.5,corners_mas,corners,0.7621,0.762,,,,
-2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,corners_menos_7.5,corners_menos,corners,0.2379,0.238,,,,
-2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,corners_mas_8.5,corners_mas,corners,0.6453,0.6507,,,,
-2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,corners_menos_8.5,corners_menos,corners,0.3547,0.3493,,,,
-2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,corners_mas_9.5,corners_mas,corners,0.518,0.5295,,,,
-2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,corners_menos_9.5,corners_menos,corners,0.482,0.4705,,,,
-2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,corners_mas_10.5,corners_mas,corners,0.3931,0.4094,,,,
-2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,corners_menos_10.5,corners_menos,corners,0.6069,0.5906,,,,
-2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,corners_mas_11.5,corners_mas,corners,0.2818,0.3002,,,,
-2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,corners_menos_11.5,corners_menos,corners,0.7182,0.6998,,,,
-2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,tarjetas_mas_2.5,tarjetas_mas,tarjetas,0.7292,0.7408,,,,
-2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,tarjetas_menos_2.5,tarjetas_menos,tarjetas,0.2708,0.2592,,,,
-2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,tarjetas_mas_3.5,tarjetas_mas,tarjetas,0.5241,0.5345,,,,
-2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,tarjetas_menos_3.5,tarjetas_menos,tarjetas,0.4759,0.4655,,,,
-2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,tarjetas_mas_4.5,tarjetas_mas,tarjetas,0.3298,0.3356,,,,
-2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,tarjetas_menos_4.5,tarjetas_menos,tarjetas,0.6702,0.6644,,,,
-2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,tarjetas_mas_5.5,tarjetas_mas,tarjetas,0.1827,0.1842,,,,
-2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,tarjetas_menos_5.5,tarjetas_menos,tarjetas,0.8173,0.8158,,,,
-2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,1x2_local,1x2_local,resultado,0.287,0.2485,0.2714,3.46,,
-2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,1x2_empate,1x2_empate,resultado,0.2617,0.2646,0.2544,3.69,,
-2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,1x2_visitante,1x2_visitante,resultado,0.4513,0.4635,0.4742,1.98,,
-2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,dc_1x,dc_1x,resultado,0.5487,0.5365,0.5258,,,
-2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,dc_x2,dc_x2,resultado,0.713,0.7515,0.7286,,,
-2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,dc_12,dc_12,resultado,0.7383,0.7354,0.7456,,,
-2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,ambos_si,ambos_si,goles,0.619,0.6224,,,,
-2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,ambos_no,ambos_no,goles,0.381,0.3776,,,,
-2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,goles_mas_1.5,goles_mas,goles,0.8226,0.8415,,,,
-2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,goles_menos_1.5,goles_menos,goles,0.1774,0.1585,,,,
-2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,goles_mas_2.5,goles_mas,goles,0.5901,0.608,0.5733,1.63,,
-2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,goles_menos_2.5,goles_menos,goles,0.4099,0.392,0.4267,2.19,,
-2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,goles_mas_3.5,goles_mas,goles,0.3662,0.3724,,,,
-2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,goles_menos_3.5,goles_menos,goles,0.6338,0.6276,,,,
-2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,corners_mas_7.5,corners_mas,corners,0.7734,0.7728,,,,
-2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,corners_menos_7.5,corners_menos,corners,0.2266,0.2272,,,,
-2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,corners_mas_8.5,corners_mas,corners,0.6592,0.6639,,,,
-2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,corners_menos_8.5,corners_menos,corners,0.3408,0.3361,,,,
-2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,corners_mas_9.5,corners_mas,corners,0.5332,0.5441,,,,
-2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,corners_menos_9.5,corners_menos,corners,0.4668,0.4559,,,,
-2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,corners_mas_10.5,corners_mas,corners,0.4082,0.424,,,,
-2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,corners_menos_10.5,corners_menos,corners,0.5918,0.576,,,,
-2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,corners_mas_11.5,corners_mas,corners,0.2953,0.3136,,,,
-2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,corners_menos_11.5,corners_menos,corners,0.7047,0.6864,,,,
-2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,tarjetas_mas_2.5,tarjetas_mas,tarjetas,0.8045,0.815,,,,
-2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,tarjetas_menos_2.5,tarjetas_menos,tarjetas,0.1955,0.185,,,,
-2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,tarjetas_mas_3.5,tarjetas_mas,tarjetas,0.6255,0.6372,,,,
-2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,tarjetas_menos_3.5,tarjetas_menos,tarjetas,0.3745,0.3628,,,,
-2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,tarjetas_mas_4.5,tarjetas_mas,tarjetas,0.4325,0.441,,,,
-2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,tarjetas_menos_4.5,tarjetas_menos,tarjetas,0.5675,0.559,,,,
-2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,tarjetas_mas_5.5,tarjetas_mas,tarjetas,0.2658,0.2697,,,,
-2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,tarjetas_menos_5.5,tarjetas_menos,tarjetas,0.7342,0.7303,,,,
-2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,1x2_local,1x2_local,resultado,0.1863,0.1356,0.1482,6.32,,
-2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,1x2_empate,1x2_empate,resultado,0.2654,0.2687,0.2148,4.36,,
-2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,1x2_visitante,1x2_visitante,resultado,0.5482,0.5827,0.637,1.47,,
-2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,dc_1x,dc_1x,resultado,0.4518,0.4173,0.363,,,
-2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,dc_x2,dc_x2,resultado,0.8137,0.8644,0.8518,,,
-2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,dc_12,dc_12,resultado,0.7346,0.7313,0.7852,,,
-2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,ambos_si,ambos_si,goles,0.5054,0.5106,,,,
-2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,ambos_no,ambos_no,goles,0.4946,0.4894,,,,
-2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,goles_mas_1.5,goles_mas,goles,0.7519,0.7724,,,,
-2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,goles_menos_1.5,goles_menos,goles,0.2481,0.2276,,,,
-2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,goles_mas_2.5,goles_mas,goles,0.489,0.5023,0.5426,1.72,,
-2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,goles_menos_2.5,goles_menos,goles,0.511,0.4977,0.4574,2.04,,
-2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,goles_mas_3.5,goles_mas,goles,0.2705,0.2711,,,,
-2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,goles_menos_3.5,goles_menos,goles,0.7295,0.7289,,,,
-2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,corners_mas_7.5,corners_mas,corners,0.7722,0.7717,,,,
-2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,corners_menos_7.5,corners_menos,corners,0.2278,0.2283,,,,
-2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,corners_mas_8.5,corners_mas,corners,0.6578,0.6625,,,,
-2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,corners_menos_8.5,corners_menos,corners,0.3422,0.3375,,,,
-2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,corners_mas_9.5,corners_mas,corners,0.5316,0.5425,,,,
-2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,corners_menos_9.5,corners_menos,corners,0.4684,0.4575,,,,
-2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,corners_mas_10.5,corners_mas,corners,0.4066,0.4225,,,,
-2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,corners_menos_10.5,corners_menos,corners,0.5934,0.5775,,,,
-2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,corners_mas_11.5,corners_mas,corners,0.2938,0.3122,,,,
-2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,corners_menos_11.5,corners_menos,corners,0.7062,0.6878,,,,
-2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,tarjetas_mas_2.5,tarjetas_mas,tarjetas,0.8217,0.8318,,,,
-2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,tarjetas_menos_2.5,tarjetas_menos,tarjetas,0.1783,0.1682,,,,
-2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,tarjetas_mas_3.5,tarjetas_mas,tarjetas,0.6507,0.6625,,,,
-2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,tarjetas_menos_3.5,tarjetas_menos,tarjetas,0.3493,0.3375,,,,
-2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,tarjetas_mas_4.5,tarjetas_mas,tarjetas,0.46,0.4692,,,,
-2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,tarjetas_menos_4.5,tarjetas_menos,tarjetas,0.54,0.5308,,,,
-2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,tarjetas_mas_5.5,tarjetas_mas,tarjetas,0.29,0.2946,,,,
-2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,tarjetas_menos_5.5,tarjetas_menos,tarjetas,0.71,0.7054,,,,
-2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,1x2_local,1x2_local,resultado,0.5783,0.6259,0.6059,1.55,,
-2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,1x2_empate,1x2_empate,resultado,0.2359,0.2373,0.2189,4.29,,
-2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,1x2_visitante,1x2_visitante,resultado,0.1857,0.1506,0.1752,5.36,,
-2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,dc_1x,dc_1x,resultado,0.8143,0.8494,0.8248,,,
-2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,dc_x2,dc_x2,resultado,0.4217,0.3741,0.3941,,,
-2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,dc_12,dc_12,resultado,0.7641,0.7627,0.7811,,,
-2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,ambos_si,ambos_si,goles,0.5839,0.5879,,,,
-2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,ambos_no,ambos_no,goles,0.4161,0.4121,,,,
-2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,goles_mas_1.5,goles_mas,goles,0.8263,0.8451,,,,
-2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,goles_menos_1.5,goles_menos,goles,0.1737,0.1549,,,,
-2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,goles_mas_2.5,goles_mas,goles,0.5976,0.6157,0.5707,1.64,,
-2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,goles_menos_2.5,goles_menos,goles,0.4024,0.3843,0.4293,2.18,,
-2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,goles_mas_3.5,goles_mas,goles,0.3738,0.3805,,,,
-2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,goles_menos_3.5,goles_menos,goles,0.6262,0.6195,,,,
-2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,corners_mas_7.5,corners_mas,corners,0.7671,0.7668,,,,
-2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,corners_menos_7.5,corners_menos,corners,0.2329,0.2332,,,,
-2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,corners_mas_8.5,corners_mas,corners,0.6515,0.6566,,,,
-2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,corners_menos_8.5,corners_menos,corners,0.3485,0.3434,,,,
-2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,corners_mas_9.5,corners_mas,corners,0.5247,0.5359,,,,
-2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,corners_menos_9.5,corners_menos,corners,0.4753,0.4641,,,,
-2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,corners_mas_10.5,corners_mas,corners,0.3997,0.4158,,,,
-2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,corners_menos_10.5,corners_menos,corners,0.6003,0.5842,,,,
-2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,corners_mas_11.5,corners_mas,corners,0.2877,0.3061,,,,
-2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,corners_menos_11.5,corners_menos,corners,0.7123,0.6939,,,,
-2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,tarjetas_mas_2.5,tarjetas_mas,tarjetas,0.7994,0.81,,,,
-2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,tarjetas_menos_2.5,tarjetas_menos,tarjetas,0.2006,0.19,,,,
-2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,tarjetas_mas_3.5,tarjetas_mas,tarjetas,0.6183,0.6299,,,,
-2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,tarjetas_menos_3.5,tarjetas_menos,tarjetas,0.3817,0.3701,,,,
-2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,tarjetas_mas_4.5,tarjetas_mas,tarjetas,0.4247,0.433,,,,
-2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,tarjetas_menos_4.5,tarjetas_menos,tarjetas,0.5753,0.567,,,,
-2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,tarjetas_mas_5.5,tarjetas_mas,tarjetas,0.2591,0.2628,,,,
-2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,tarjetas_menos_5.5,tarjetas_menos,tarjetas,0.7409,0.7372,,,,
-2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,1x2_local,1x2_local,resultado,0.412,0.4078,0.4534,2.07,,
-2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,1x2_empate,1x2_empate,resultado,0.2746,0.2784,0.2689,3.49,,
-2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,1x2_visitante,1x2_visitante,resultado,0.3134,0.2945,0.2777,3.38,,
-2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,dc_1x,dc_1x,resultado,0.6866,0.7055,0.7223,,,
-2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,dc_x2,dc_x2,resultado,0.588,0.5922,0.5466,,,
-2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,dc_12,dc_12,resultado,0.7254,0.7216,0.7311,,,
-2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,ambos_si,ambos_si,goles,0.5941,0.5979,,,,
-2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,ambos_no,ambos_no,goles,0.4059,0.4021,,,,
-2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,goles_mas_1.5,goles_mas,goles,0.7968,0.8166,,,,
-2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,goles_menos_1.5,goles_menos,goles,0.2032,0.1834,,,,
-2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,goles_mas_2.5,goles_mas,goles,0.5504,0.5667,0.5214,1.79,,
-2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,goles_menos_2.5,goles_menos,goles,0.4496,0.4333,0.4786,1.95,,
-2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,goles_mas_3.5,goles_mas,goles,0.3269,0.3308,,,,
-2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,goles_menos_3.5,goles_menos,goles,0.6731,0.6692,,,,
-2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,corners_mas_7.5,corners_mas,corners,0.7786,0.7778,,,,
-2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,corners_menos_7.5,corners_menos,corners,0.2214,0.2222,,,,
-2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,corners_mas_8.5,corners_mas,corners,0.6656,0.67,,,,
-2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,corners_menos_8.5,corners_menos,corners,0.3344,0.33,,,,
-2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,corners_mas_9.5,corners_mas,corners,0.5404,0.5509,,,,
-2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,corners_menos_9.5,corners_menos,corners,0.4596,0.4491,,,,
-2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,corners_mas_10.5,corners_mas,corners,0.4153,0.4309,,,,
-2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,corners_menos_10.5,corners_menos,corners,0.5847,0.5691,,,,
-2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,corners_mas_11.5,corners_mas,corners,0.3017,0.3199,,,,
-2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,corners_menos_11.5,corners_menos,corners,0.6983,0.6801,,,,
-2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,tarjetas_mas_2.5,tarjetas_mas,tarjetas,0.8596,0.8685,,,,
-2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,tarjetas_menos_2.5,tarjetas_menos,tarjetas,0.1404,0.1315,,,,
-2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,tarjetas_mas_3.5,tarjetas_mas,tarjetas,0.7092,0.7209,,,,
-2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,tarjetas_menos_3.5,tarjetas_menos,tarjetas,0.2908,0.2791,,,,
-2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,tarjetas_mas_4.5,tarjetas_mas,tarjetas,0.5278,0.5383,,,,
-2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,tarjetas_menos_4.5,tarjetas_menos,tarjetas,0.4722,0.4617,,,,
-2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,tarjetas_mas_5.5,tarjetas_mas,tarjetas,0.3529,0.3593,,,,
-2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,tarjetas_menos_5.5,tarjetas_menos,tarjetas,0.6471,0.6407,,,,
-2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,1x2_local,1x2_local,resultado,0.378,0.3631,0.3724,2.52,,
-2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,1x2_empate,1x2_empate,resultado,0.2597,0.2625,0.2476,3.79,,
-2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,1x2_visitante,1x2_visitante,resultado,0.3623,0.3536,0.38,2.47,,
-2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,dc_1x,dc_1x,resultado,0.6377,0.6464,0.62,,,
-2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,dc_x2,dc_x2,resultado,0.622,0.6369,0.6276,,,
-2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,dc_12,dc_12,resultado,0.7403,0.7375,0.7524,,,
-2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,ambos_si,ambos_si,goles,0.6481,0.651,,,,
-2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,ambos_no,ambos_no,goles,0.3519,0.349,,,,
-2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,goles_mas_1.5,goles_mas,goles,0.8402,0.8584,,,,
-2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,goles_menos_1.5,goles_menos,goles,0.1598,0.1416,,,,
-2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,goles_mas_2.5,goles_mas,goles,0.6183,0.6371,0.657,1.42,,
-2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,goles_menos_2.5,goles_menos,goles,0.3817,0.3629,0.343,2.72,,
-2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,goles_mas_3.5,goles_mas,goles,0.3956,0.4035,,,,
-2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,goles_menos_3.5,goles_menos,goles,0.6044,0.5965,,,,
-2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,corners_mas_7.5,corners_mas,corners,0.779,0.7783,,,,
-2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,corners_menos_7.5,corners_menos,corners,0.221,0.2217,,,,
-2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,corners_mas_8.5,corners_mas,corners,0.6663,0.6706,,,,
-2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,corners_menos_8.5,corners_menos,corners,0.3337,0.3294,,,,
-2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,corners_mas_9.5,corners_mas,corners,0.5411,0.5515,,,,
-2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,corners_menos_9.5,corners_menos,corners,0.4589,0.4485,,,,
-2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,corners_mas_10.5,corners_mas,corners,0.4159,0.4315,,,,
-2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,corners_menos_10.5,corners_menos,corners,0.5841,0.5685,,,,
-2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,corners_mas_11.5,corners_mas,corners,0.3023,0.3205,,,,
-2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,corners_menos_11.5,corners_menos,corners,0.6977,0.6795,,,,
-2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,tarjetas_mas_2.5,tarjetas_mas,tarjetas,0.8718,0.8803,,,,
-2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,tarjetas_menos_2.5,tarjetas_menos,tarjetas,0.1282,0.1197,,,,
-2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,tarjetas_mas_3.5,tarjetas_mas,tarjetas,0.7292,0.7408,,,,
-2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,tarjetas_menos_3.5,tarjetas_menos,tarjetas,0.2708,0.2592,,,,
-2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,tarjetas_mas_4.5,tarjetas_mas,tarjetas,0.5523,0.5632,,,,
-2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,tarjetas_menos_4.5,tarjetas_menos,tarjetas,0.4477,0.4368,,,,
-2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,tarjetas_mas_5.5,tarjetas_mas,tarjetas,0.3768,0.3839,,,,
-2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,tarjetas_menos_5.5,tarjetas_menos,tarjetas,0.6232,0.6161,,,,
-2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,1x2_local,1x2_local,resultado,0.24,0.1935,0.1898,4.96,,
-2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,1x2_empate,1x2_empate,resultado,0.2595,0.2623,0.2253,4.18,,
-2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,1x2_visitante,1x2_visitante,resultado,0.5004,0.5243,0.5849,1.61,,
-2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,dc_1x,dc_1x,resultado,0.4996,0.4757,0.4151,,,
-2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,dc_x2,dc_x2,resultado,0.76,0.8065,0.8102,,,
-2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,dc_12,dc_12,resultado,0.7405,0.7377,0.7747,,,
-2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,ambos_si,ambos_si,goles,0.5886,0.5925,,,,
-2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,ambos_no,ambos_no,goles,0.4114,0.4075,,,,
-2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,goles_mas_1.5,goles_mas,goles,0.8073,0.8268,,,,
-2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,goles_menos_1.5,goles_menos,goles,0.1927,0.1732,,,,
-2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,goles_mas_2.5,goles_mas,goles,0.567,0.584,0.5881,1.59,,
-2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,goles_menos_2.5,goles_menos,goles,0.433,0.416,0.4119,2.27,,
-2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,goles_mas_3.5,goles_mas,goles,0.343,0.3478,,,,
-2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,goles_menos_3.5,goles_menos,goles,0.657,0.6522,,,,
-2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,corners_mas_7.5,corners_mas,corners,0.7495,0.7499,,,,
-2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,corners_menos_7.5,corners_menos,corners,0.2505,0.2501,,,,
-2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,corners_mas_8.5,corners_mas,corners,0.6299,0.6361,,,,
-2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,corners_menos_8.5,corners_menos,corners,0.3701,0.3639,,,,
-2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,corners_mas_9.5,corners_mas,corners,0.5014,0.5136,,,,
-2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,corners_menos_9.5,corners_menos,corners,0.4986,0.4864,,,,
-2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,corners_mas_10.5,corners_mas,corners,0.3769,0.3937,,,,
-2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,corners_menos_10.5,corners_menos,corners,0.6231,0.6063,,,,
-2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,corners_mas_11.5,corners_mas,corners,0.2674,0.2859,,,,
-2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,corners_menos_11.5,corners_menos,corners,0.7326,0.7141,,,,
-2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,tarjetas_mas_2.5,tarjetas_mas,tarjetas,0.8481,0.8574,,,,
-2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,tarjetas_menos_2.5,tarjetas_menos,tarjetas,0.1519,0.1426,,,,
-2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,tarjetas_mas_3.5,tarjetas_mas,tarjetas,0.6909,0.7028,,,,
-2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,tarjetas_menos_3.5,tarjetas_menos,tarjetas,0.3091,0.2972,,,,
-2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,tarjetas_mas_4.5,tarjetas_mas,tarjetas,0.5061,0.5162,,,,
-2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,tarjetas_menos_4.5,tarjetas_menos,tarjetas,0.4939,0.4838,,,,
-2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,tarjetas_mas_5.5,tarjetas_mas,tarjetas,0.3323,0.3381,,,,
-2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,tarjetas_menos_5.5,tarjetas_menos,tarjetas,0.6677,0.6619,,,,
+2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,1x2_local,1x2_local,resultado,0.3081,0.2743,0.2068,4.56,0.2068,0
+2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,1x2_empate,1x2_empate,resultado,0.294,0.2991,0.2664,3.54,0.2664,0
+2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,1x2_visitante,1x2_visitante,resultado,0.3979,0.3974,0.5268,1.79,0.5268,1
+2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,dc_1x,dc_1x,resultado,0.6021,0.6026,0.4732,,0.4732,0
+2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,dc_x2,dc_x2,resultado,0.6919,0.7257,0.7932,,0.7932,1
+2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,dc_12,dc_12,resultado,0.706,0.7009,0.7336,,0.7336,1
+2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,ambos_si,ambos_si,goles,0.5371,0.5418,,,,0
+2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,ambos_no,ambos_no,goles,0.4629,0.4582,,,,1
+2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,goles_mas_1.5,goles_mas,goles,0.7431,0.7637,,,,1
+2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,goles_menos_1.5,goles_menos,goles,0.2569,0.2363,,,,0
+2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,goles_mas_2.5,goles_mas,goles,0.4756,0.4882,0.4654,2.01,0.488,1
+2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,goles_menos_2.5,goles_menos,goles,0.5244,0.5118,0.5346,1.75,0.512,0
+2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,goles_mas_3.5,goles_mas,goles,0.2589,0.2589,,,,1
+2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,goles_menos_3.5,goles_menos,goles,0.7411,0.7411,,,,0
+2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,corners_mas_7.5,corners_mas,corners,0.759,0.759,,,,1
+2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,corners_menos_7.5,corners_menos,corners,0.241,0.241,,,,0
+2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,corners_mas_8.5,corners_mas,corners,0.6415,0.647,,,,1
+2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,corners_menos_8.5,corners_menos,corners,0.3585,0.353,,,,0
+2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,corners_mas_9.5,corners_mas,corners,0.5138,0.5255,,,,0
+2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,corners_menos_9.5,corners_menos,corners,0.4862,0.4745,,,,1
+2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,corners_mas_10.5,corners_mas,corners,0.389,0.4054,,,,0
+2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,corners_menos_10.5,corners_menos,corners,0.611,0.5946,,,,1
+2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,corners_mas_11.5,corners_mas,corners,0.2781,0.2966,,,,0
+2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,corners_menos_11.5,corners_menos,corners,0.7219,0.7034,,,,1
+2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,tarjetas_mas_2.5,tarjetas_mas,tarjetas,0.7346,0.7462,,,,1
+2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,tarjetas_menos_2.5,tarjetas_menos,tarjetas,0.2654,0.2538,,,,0
+2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,tarjetas_mas_3.5,tarjetas_mas,tarjetas,0.531,0.5416,,,,0
+2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,tarjetas_menos_3.5,tarjetas_menos,tarjetas,0.469,0.4584,,,,1
+2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,tarjetas_mas_4.5,tarjetas_mas,tarjetas,0.3364,0.3424,,,,0
+2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,tarjetas_menos_4.5,tarjetas_menos,tarjetas,0.6636,0.6576,,,,1
+2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,tarjetas_mas_5.5,tarjetas_mas,tarjetas,0.1877,0.1894,,,,0
+2026-12-29,E0,Premier League,14:30,Hull,Leeds,T Bramall,tarjetas_menos_5.5,tarjetas_menos,tarjetas,0.8123,0.8106,,,,1
+2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,1x2_local,1x2_local,resultado,0.3195,0.2885,0.3004,3.14,0.3004,0
+2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,1x2_empate,1x2_empate,resultado,0.2874,0.2921,0.2766,3.41,0.2766,1
+2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,1x2_visitante,1x2_visitante,resultado,0.3931,0.3914,0.423,2.23,0.423,0
+2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,dc_1x,dc_1x,resultado,0.6069,0.6086,0.577,,0.577,1
+2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,dc_x2,dc_x2,resultado,0.6805,0.7115,0.6996,,0.6996,1
+2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,dc_12,dc_12,resultado,0.7126,0.7079,0.7234,,0.7234,0
+2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,ambos_si,ambos_si,goles,0.5591,0.5634,,,,1
+2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,ambos_no,ambos_no,goles,0.4409,0.4366,,,,0
+2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,goles_mas_1.5,goles_mas,goles,0.7635,0.7839,,,,1
+2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,goles_menos_1.5,goles_menos,goles,0.2365,0.2161,,,,0
+2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,goles_mas_2.5,goles_mas,goles,0.5029,0.5169,0.5346,1.75,0.52,0
+2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,goles_menos_2.5,goles_menos,goles,0.4971,0.4831,0.4654,2.01,0.48,1
+2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,goles_mas_3.5,goles_mas,goles,0.2828,0.2842,,,,0
+2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,goles_menos_3.5,goles_menos,goles,0.7172,0.7158,,,,1
+2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,corners_mas_7.5,corners_mas,corners,0.7969,0.7954,,,,0
+2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,corners_menos_7.5,corners_menos,corners,0.2031,0.2046,,,,1
+2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,corners_mas_8.5,corners_mas,corners,0.6887,0.692,,,,0
+2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,corners_menos_8.5,corners_menos,corners,0.3113,0.308,,,,1
+2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,corners_mas_9.5,corners_mas,corners,0.5663,0.5755,,,,0
+2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,corners_menos_9.5,corners_menos,corners,0.4337,0.4245,,,,1
+2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,corners_mas_10.5,corners_mas,corners,0.4414,0.4561,,,,0
+2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,corners_menos_10.5,corners_menos,corners,0.5586,0.5439,,,,1
+2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,corners_mas_11.5,corners_mas,corners,0.3256,0.3436,,,,0
+2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,corners_menos_11.5,corners_menos,corners,0.6744,0.6564,,,,1
+2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,tarjetas_mas_2.5,tarjetas_mas,tarjetas,0.7751,0.7861,,,,1
+2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,tarjetas_menos_2.5,tarjetas_menos,tarjetas,0.2249,0.2139,,,,0
+2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,tarjetas_mas_3.5,tarjetas_mas,tarjetas,0.5843,0.5956,,,,1
+2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,tarjetas_menos_3.5,tarjetas_menos,tarjetas,0.4157,0.4044,,,,0
+2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,tarjetas_mas_4.5,tarjetas_mas,tarjetas,0.3891,0.3965,,,,1
+2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,tarjetas_menos_4.5,tarjetas_menos,tarjetas,0.6109,0.6035,,,,0
+2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,tarjetas_mas_5.5,tarjetas_mas,tarjetas,0.2294,0.2322,,,,1
+2026-12-29,E0,Premier League,14:30,Tottenham,Brighton,J Gillett,tarjetas_menos_5.5,tarjetas_menos,tarjetas,0.7706,0.7678,,,,0
+2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,1x2_local,1x2_local,resultado,0.2215,0.1729,0.1866,5.04,0.1726,0
+2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,1x2_empate,1x2_empate,resultado,0.2514,0.2537,0.2218,4.24,0.2196,1
+2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,1x2_visitante,1x2_visitante,resultado,0.5271,0.557,0.5915,1.59,0.6078,0
+2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,dc_1x,dc_1x,resultado,0.4729,0.443,0.4085,,0.3922,1
+2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,dc_x2,dc_x2,resultado,0.7785,0.8271,0.8134,,0.8274,1
+2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,dc_12,dc_12,resultado,0.7486,0.7463,0.7782,,0.7804,0
+2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,ambos_si,ambos_si,goles,0.5909,0.5948,,,,0
+2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,ambos_no,ambos_no,goles,0.4091,0.4052,,,,1
+2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,goles_mas_1.5,goles_mas,goles,0.816,0.8352,,,,0
+2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,goles_menos_1.5,goles_menos,goles,0.184,0.1648,,,,1
+2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,goles_mas_2.5,goles_mas,goles,0.5806,0.5981,0.6036,1.55,0.6071,0
+2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,goles_menos_2.5,goles_menos,goles,0.4194,0.4019,0.3964,2.36,0.3929,1
+2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,goles_mas_3.5,goles_mas,goles,0.3566,0.3622,,,,0
+2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,goles_menos_3.5,goles_menos,goles,0.6434,0.6378,,,,1
+2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,corners_mas_7.5,corners_mas,corners,0.7812,0.7804,,,,1
+2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,corners_menos_7.5,corners_menos,corners,0.2188,0.2196,,,,0
+2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,corners_mas_8.5,corners_mas,corners,0.669,0.6732,,,,0
+2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,corners_menos_8.5,corners_menos,corners,0.331,0.3268,,,,1
+2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,corners_mas_9.5,corners_mas,corners,0.5441,0.5544,,,,0
+2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,corners_menos_9.5,corners_menos,corners,0.4559,0.4456,,,,1
+2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,corners_mas_10.5,corners_mas,corners,0.419,0.4345,,,,0
+2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,corners_menos_10.5,corners_menos,corners,0.581,0.5655,,,,1
+2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,corners_mas_11.5,corners_mas,corners,0.3051,0.3233,,,,0
+2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,corners_menos_11.5,corners_menos,corners,0.6949,0.6767,,,,1
+2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,tarjetas_mas_2.5,tarjetas_mas,tarjetas,0.7557,0.767,,,,0
+2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,tarjetas_menos_2.5,tarjetas_menos,tarjetas,0.2443,0.233,,,,1
+2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,tarjetas_mas_3.5,tarjetas_mas,tarjetas,0.5583,0.5692,,,,0
+2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,tarjetas_menos_3.5,tarjetas_menos,tarjetas,0.4417,0.4308,,,,1
+2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,tarjetas_mas_4.5,tarjetas_mas,tarjetas,0.3629,0.3696,,,,0
+2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,tarjetas_menos_4.5,tarjetas_menos,tarjetas,0.6371,0.6304,,,,1
+2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,tarjetas_mas_5.5,tarjetas_mas,tarjetas,0.2083,0.2106,,,,0
+2026-12-29,E0,Premier League,15:15,Everton,Man City,C Kavanagh,tarjetas_menos_5.5,tarjetas_menos,tarjetas,0.7917,0.7894,,,,1
+2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,1x2_local,1x2_local,resultado,0.2869,0.2484,0.2242,4.19,0.2254,0
+2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,1x2_empate,1x2_empate,resultado,0.2646,0.2678,0.239,3.93,0.2409,0
+2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,1x2_visitante,1x2_visitante,resultado,0.4485,0.46,0.5368,1.75,0.5336,1
+2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,dc_1x,dc_1x,resultado,0.5515,0.54,0.4632,,0.4664,0
+2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,dc_x2,dc_x2,resultado,0.7131,0.7516,0.7758,,0.7746,1
+2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,dc_12,dc_12,resultado,0.7354,0.7322,0.761,,0.7591,1
+2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,ambos_si,ambos_si,goles,0.6105,0.614,,,,1
+2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,ambos_no,ambos_no,goles,0.3895,0.386,,,,0
+2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,goles_mas_1.5,goles_mas,goles,0.8152,0.8344,,,,1
+2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,goles_menos_1.5,goles_menos,goles,0.1848,0.1656,,,,0
+2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,goles_mas_2.5,goles_mas,goles,0.5786,0.596,0.5943,1.57,0.5891,1
+2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,goles_menos_2.5,goles_menos,goles,0.4214,0.404,0.4057,2.3,0.4109,0
+2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,goles_mas_3.5,goles_mas,goles,0.3545,0.36,,,,1
+2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,goles_menos_3.5,goles_menos,goles,0.6455,0.64,,,,0
+2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,corners_mas_7.5,corners_mas,corners,0.7621,0.762,,,,1
+2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,corners_menos_7.5,corners_menos,corners,0.2379,0.238,,,,0
+2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,corners_mas_8.5,corners_mas,corners,0.6453,0.6507,,,,1
+2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,corners_menos_8.5,corners_menos,corners,0.3547,0.3493,,,,0
+2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,corners_mas_9.5,corners_mas,corners,0.518,0.5295,,,,1
+2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,corners_menos_9.5,corners_menos,corners,0.482,0.4705,,,,0
+2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,corners_mas_10.5,corners_mas,corners,0.3931,0.4094,,,,1
+2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,corners_menos_10.5,corners_menos,corners,0.6069,0.5906,,,,0
+2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,corners_mas_11.5,corners_mas,corners,0.2818,0.3002,,,,0
+2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,corners_menos_11.5,corners_menos,corners,0.7182,0.6998,,,,1
+2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,tarjetas_mas_2.5,tarjetas_mas,tarjetas,0.7292,0.7408,,,,1
+2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,tarjetas_menos_2.5,tarjetas_menos,tarjetas,0.2708,0.2592,,,,0
+2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,tarjetas_mas_3.5,tarjetas_mas,tarjetas,0.5241,0.5345,,,,1
+2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,tarjetas_menos_3.5,tarjetas_menos,tarjetas,0.4759,0.4655,,,,0
+2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,tarjetas_mas_4.5,tarjetas_mas,tarjetas,0.3298,0.3356,,,,1
+2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,tarjetas_menos_4.5,tarjetas_menos,tarjetas,0.6702,0.6644,,,,0
+2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,tarjetas_mas_5.5,tarjetas_mas,tarjetas,0.1827,0.1842,,,,0
+2026-12-30,E0,Premier League,14:30,Coventry,Brentford,J Smith,tarjetas_menos_5.5,tarjetas_menos,tarjetas,0.8173,0.8158,,,,1
+2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,1x2_local,1x2_local,resultado,0.287,0.2485,0.2714,3.46,0.2809,0
+2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,1x2_empate,1x2_empate,resultado,0.2617,0.2646,0.2544,3.69,0.2674,0
+2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,1x2_visitante,1x2_visitante,resultado,0.4513,0.4635,0.4742,1.98,0.4517,1
+2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,dc_1x,dc_1x,resultado,0.5487,0.5365,0.5258,,0.5483,0
+2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,dc_x2,dc_x2,resultado,0.713,0.7515,0.7286,,0.7191,1
+2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,dc_12,dc_12,resultado,0.7383,0.7354,0.7456,,0.7326,1
+2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,ambos_si,ambos_si,goles,0.619,0.6224,,,,0
+2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,ambos_no,ambos_no,goles,0.381,0.3776,,,,1
+2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,goles_mas_1.5,goles_mas,goles,0.8226,0.8415,,,,1
+2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,goles_menos_1.5,goles_menos,goles,0.1774,0.1585,,,,0
+2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,goles_mas_2.5,goles_mas,goles,0.5901,0.608,0.5733,1.63,0.528,0
+2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,goles_menos_2.5,goles_menos,goles,0.4099,0.392,0.4267,2.19,0.472,1
+2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,goles_mas_3.5,goles_mas,goles,0.3662,0.3724,,,,0
+2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,goles_menos_3.5,goles_menos,goles,0.6338,0.6276,,,,1
+2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,corners_mas_7.5,corners_mas,corners,0.7734,0.7728,,,,1
+2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,corners_menos_7.5,corners_menos,corners,0.2266,0.2272,,,,0
+2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,corners_mas_8.5,corners_mas,corners,0.6592,0.6639,,,,1
+2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,corners_menos_8.5,corners_menos,corners,0.3408,0.3361,,,,0
+2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,corners_mas_9.5,corners_mas,corners,0.5332,0.5441,,,,1
+2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,corners_menos_9.5,corners_menos,corners,0.4668,0.4559,,,,0
+2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,corners_mas_10.5,corners_mas,corners,0.4082,0.424,,,,0
+2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,corners_menos_10.5,corners_menos,corners,0.5918,0.576,,,,1
+2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,corners_mas_11.5,corners_mas,corners,0.2953,0.3136,,,,0
+2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,corners_menos_11.5,corners_menos,corners,0.7047,0.6864,,,,1
+2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,tarjetas_mas_2.5,tarjetas_mas,tarjetas,0.8045,0.815,,,,1
+2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,tarjetas_menos_2.5,tarjetas_menos,tarjetas,0.1955,0.185,,,,0
+2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,tarjetas_mas_3.5,tarjetas_mas,tarjetas,0.6255,0.6372,,,,1
+2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,tarjetas_menos_3.5,tarjetas_menos,tarjetas,0.3745,0.3628,,,,0
+2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,tarjetas_mas_4.5,tarjetas_mas,tarjetas,0.4325,0.441,,,,1
+2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,tarjetas_menos_4.5,tarjetas_menos,tarjetas,0.5675,0.559,,,,0
+2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,tarjetas_mas_5.5,tarjetas_mas,tarjetas,0.2658,0.2697,,,,1
+2026-12-30,E0,Premier League,14:30,Crystal Palace,Bournemouth,A Kitchen,tarjetas_menos_5.5,tarjetas_menos,tarjetas,0.7342,0.7303,,,,0
+2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,1x2_local,1x2_local,resultado,0.1863,0.1356,0.1482,6.32,0.1509,0
+2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,1x2_empate,1x2_empate,resultado,0.2654,0.2687,0.2148,4.36,0.2328,0
+2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,1x2_visitante,1x2_visitante,resultado,0.5482,0.5827,0.637,1.47,0.6163,1
+2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,dc_1x,dc_1x,resultado,0.4518,0.4173,0.363,,0.3837,0
+2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,dc_x2,dc_x2,resultado,0.8137,0.8644,0.8518,,0.8491,1
+2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,dc_12,dc_12,resultado,0.7346,0.7313,0.7852,,0.7672,1
+2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,ambos_si,ambos_si,goles,0.5054,0.5106,,,,1
+2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,ambos_no,ambos_no,goles,0.4946,0.4894,,,,0
+2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,goles_mas_1.5,goles_mas,goles,0.7519,0.7724,,,,1
+2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,goles_menos_1.5,goles_menos,goles,0.2481,0.2276,,,,0
+2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,goles_mas_2.5,goles_mas,goles,0.489,0.5023,0.5426,1.72,0.4973,1
+2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,goles_menos_2.5,goles_menos,goles,0.511,0.4977,0.4574,2.04,0.5027,0
+2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,goles_mas_3.5,goles_mas,goles,0.2705,0.2711,,,,0
+2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,goles_menos_3.5,goles_menos,goles,0.7295,0.7289,,,,1
+2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,corners_mas_7.5,corners_mas,corners,0.7722,0.7717,,,,0
+2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,corners_menos_7.5,corners_menos,corners,0.2278,0.2283,,,,1
+2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,corners_mas_8.5,corners_mas,corners,0.6578,0.6625,,,,0
+2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,corners_menos_8.5,corners_menos,corners,0.3422,0.3375,,,,1
+2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,corners_mas_9.5,corners_mas,corners,0.5316,0.5425,,,,0
+2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,corners_menos_9.5,corners_menos,corners,0.4684,0.4575,,,,1
+2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,corners_mas_10.5,corners_mas,corners,0.4066,0.4225,,,,0
+2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,corners_menos_10.5,corners_menos,corners,0.5934,0.5775,,,,1
+2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,corners_mas_11.5,corners_mas,corners,0.2938,0.3122,,,,0
+2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,corners_menos_11.5,corners_menos,corners,0.7062,0.6878,,,,1
+2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,tarjetas_mas_2.5,tarjetas_mas,tarjetas,0.8217,0.8318,,,,0
+2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,tarjetas_menos_2.5,tarjetas_menos,tarjetas,0.1783,0.1682,,,,1
+2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,tarjetas_mas_3.5,tarjetas_mas,tarjetas,0.6507,0.6625,,,,0
+2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,tarjetas_menos_3.5,tarjetas_menos,tarjetas,0.3493,0.3375,,,,1
+2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,tarjetas_mas_4.5,tarjetas_mas,tarjetas,0.46,0.4692,,,,0
+2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,tarjetas_menos_4.5,tarjetas_menos,tarjetas,0.54,0.5308,,,,1
+2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,tarjetas_mas_5.5,tarjetas_mas,tarjetas,0.29,0.2946,,,,0
+2026-12-30,E0,Premier League,14:30,Fulham,Arsenal,C Pawson,tarjetas_menos_5.5,tarjetas_menos,tarjetas,0.71,0.7054,,,,1
+2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,1x2_local,1x2_local,resultado,0.5783,0.6259,0.6059,1.55,0.6342,1
+2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,1x2_empate,1x2_empate,resultado,0.2359,0.2373,0.2189,4.29,0.2128,0
+2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,1x2_visitante,1x2_visitante,resultado,0.1857,0.1506,0.1752,5.36,0.1529,0
+2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,dc_1x,dc_1x,resultado,0.8143,0.8494,0.8248,,0.8471,1
+2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,dc_x2,dc_x2,resultado,0.4217,0.3741,0.3941,,0.3658,0
+2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,dc_12,dc_12,resultado,0.7641,0.7627,0.7811,,0.7872,1
+2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,ambos_si,ambos_si,goles,0.5839,0.5879,,,,0
+2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,ambos_no,ambos_no,goles,0.4161,0.4121,,,,1
+2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,goles_mas_1.5,goles_mas,goles,0.8263,0.8451,,,,1
+2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,goles_menos_1.5,goles_menos,goles,0.1737,0.1549,,,,0
+2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,goles_mas_2.5,goles_mas,goles,0.5976,0.6157,0.5707,1.64,0.5755,0
+2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,goles_menos_2.5,goles_menos,goles,0.4024,0.3843,0.4293,2.18,0.4245,1
+2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,goles_mas_3.5,goles_mas,goles,0.3738,0.3805,,,,0
+2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,goles_menos_3.5,goles_menos,goles,0.6262,0.6195,,,,1
+2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,corners_mas_7.5,corners_mas,corners,0.7671,0.7668,,,,0
+2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,corners_menos_7.5,corners_menos,corners,0.2329,0.2332,,,,1
+2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,corners_mas_8.5,corners_mas,corners,0.6515,0.6566,,,,0
+2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,corners_menos_8.5,corners_menos,corners,0.3485,0.3434,,,,1
+2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,corners_mas_9.5,corners_mas,corners,0.5247,0.5359,,,,0
+2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,corners_menos_9.5,corners_menos,corners,0.4753,0.4641,,,,1
+2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,corners_mas_10.5,corners_mas,corners,0.3997,0.4158,,,,0
+2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,corners_menos_10.5,corners_menos,corners,0.6003,0.5842,,,,1
+2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,corners_mas_11.5,corners_mas,corners,0.2877,0.3061,,,,0
+2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,corners_menos_11.5,corners_menos,corners,0.7123,0.6939,,,,1
+2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,tarjetas_mas_2.5,tarjetas_mas,tarjetas,0.7994,0.81,,,,1
+2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,tarjetas_menos_2.5,tarjetas_menos,tarjetas,0.2006,0.19,,,,0
+2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,tarjetas_mas_3.5,tarjetas_mas,tarjetas,0.6183,0.6299,,,,1
+2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,tarjetas_menos_3.5,tarjetas_menos,tarjetas,0.3817,0.3701,,,,0
+2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,tarjetas_mas_4.5,tarjetas_mas,tarjetas,0.4247,0.433,,,,1
+2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,tarjetas_menos_4.5,tarjetas_menos,tarjetas,0.5753,0.567,,,,0
+2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,tarjetas_mas_5.5,tarjetas_mas,tarjetas,0.2591,0.2628,,,,1
+2026-12-30,E0,Premier League,14:30,Man United,Sunderland,S Attwell,tarjetas_menos_5.5,tarjetas_menos,tarjetas,0.7409,0.7372,,,,0
+2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,1x2_local,1x2_local,resultado,0.412,0.4078,0.4534,2.07,0.4841,0
+2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,1x2_empate,1x2_empate,resultado,0.2746,0.2784,0.2689,3.49,0.2608,1
+2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,1x2_visitante,1x2_visitante,resultado,0.3134,0.2945,0.2777,3.38,0.2551,0
+2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,dc_1x,dc_1x,resultado,0.6866,0.7055,0.7223,,0.7449,1
+2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,dc_x2,dc_x2,resultado,0.588,0.5922,0.5466,,0.5159,1
+2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,dc_12,dc_12,resultado,0.7254,0.7216,0.7311,,0.7392,0
+2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,ambos_si,ambos_si,goles,0.5941,0.5979,,,,1
+2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,ambos_no,ambos_no,goles,0.4059,0.4021,,,,0
+2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,goles_mas_1.5,goles_mas,goles,0.7968,0.8166,,,,1
+2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,goles_menos_1.5,goles_menos,goles,0.2032,0.1834,,,,0
+2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,goles_mas_2.5,goles_mas,goles,0.5504,0.5667,0.5214,1.79,0.5426,1
+2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,goles_menos_2.5,goles_menos,goles,0.4496,0.4333,0.4786,1.95,0.4574,0
+2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,goles_mas_3.5,goles_mas,goles,0.3269,0.3308,,,,1
+2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,goles_menos_3.5,goles_menos,goles,0.6731,0.6692,,,,0
+2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,corners_mas_7.5,corners_mas,corners,0.7786,0.7778,,,,1
+2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,corners_menos_7.5,corners_menos,corners,0.2214,0.2222,,,,0
+2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,corners_mas_8.5,corners_mas,corners,0.6656,0.67,,,,1
+2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,corners_menos_8.5,corners_menos,corners,0.3344,0.33,,,,0
+2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,corners_mas_9.5,corners_mas,corners,0.5404,0.5509,,,,1
+2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,corners_menos_9.5,corners_menos,corners,0.4596,0.4491,,,,0
+2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,corners_mas_10.5,corners_mas,corners,0.4153,0.4309,,,,1
+2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,corners_menos_10.5,corners_menos,corners,0.5847,0.5691,,,,0
+2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,corners_mas_11.5,corners_mas,corners,0.3017,0.3199,,,,1
+2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,corners_menos_11.5,corners_menos,corners,0.6983,0.6801,,,,0
+2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,tarjetas_mas_2.5,tarjetas_mas,tarjetas,0.8596,0.8685,,,,1
+2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,tarjetas_menos_2.5,tarjetas_menos,tarjetas,0.1404,0.1315,,,,0
+2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,tarjetas_mas_3.5,tarjetas_mas,tarjetas,0.7092,0.7209,,,,1
+2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,tarjetas_menos_3.5,tarjetas_menos,tarjetas,0.2908,0.2791,,,,0
+2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,tarjetas_mas_4.5,tarjetas_mas,tarjetas,0.5278,0.5383,,,,1
+2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,tarjetas_menos_4.5,tarjetas_menos,tarjetas,0.4722,0.4617,,,,0
+2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,tarjetas_mas_5.5,tarjetas_mas,tarjetas,0.3529,0.3593,,,,0
+2026-12-30,E0,Premier League,14:30,Newcastle,Nott'm Forest,S Hooper,tarjetas_menos_5.5,tarjetas_menos,tarjetas,0.6471,0.6407,,,,1
+2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,1x2_local,1x2_local,resultado,0.378,0.3631,0.3724,2.52,0.3699,0
+2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,1x2_empate,1x2_empate,resultado,0.2597,0.2625,0.2476,3.79,0.2529,0
+2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,1x2_visitante,1x2_visitante,resultado,0.3623,0.3536,0.38,2.47,0.3773,1
+2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,dc_1x,dc_1x,resultado,0.6377,0.6464,0.62,,0.6227,0
+2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,dc_x2,dc_x2,resultado,0.622,0.6369,0.6276,,0.6301,1
+2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,dc_12,dc_12,resultado,0.7403,0.7375,0.7524,,0.7471,1
+2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,ambos_si,ambos_si,goles,0.6481,0.651,,,,1
+2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,ambos_no,ambos_no,goles,0.3519,0.349,,,,0
+2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,goles_mas_1.5,goles_mas,goles,0.8402,0.8584,,,,1
+2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,goles_menos_1.5,goles_menos,goles,0.1598,0.1416,,,,0
+2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,goles_mas_2.5,goles_mas,goles,0.6183,0.6371,0.657,1.42,0.6706,1
+2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,goles_menos_2.5,goles_menos,goles,0.3817,0.3629,0.343,2.72,0.3294,0
+2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,goles_mas_3.5,goles_mas,goles,0.3956,0.4035,,,,1
+2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,goles_menos_3.5,goles_menos,goles,0.6044,0.5965,,,,0
+2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,corners_mas_7.5,corners_mas,corners,0.779,0.7783,,,,1
+2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,corners_menos_7.5,corners_menos,corners,0.221,0.2217,,,,0
+2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,corners_mas_8.5,corners_mas,corners,0.6663,0.6706,,,,1
+2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,corners_menos_8.5,corners_menos,corners,0.3337,0.3294,,,,0
+2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,corners_mas_9.5,corners_mas,corners,0.5411,0.5515,,,,1
+2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,corners_menos_9.5,corners_menos,corners,0.4589,0.4485,,,,0
+2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,corners_mas_10.5,corners_mas,corners,0.4159,0.4315,,,,1
+2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,corners_menos_10.5,corners_menos,corners,0.5841,0.5685,,,,0
+2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,corners_mas_11.5,corners_mas,corners,0.3023,0.3205,,,,1
+2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,corners_menos_11.5,corners_menos,corners,0.6977,0.6795,,,,0
+2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,tarjetas_mas_2.5,tarjetas_mas,tarjetas,0.8718,0.8803,,,,1
+2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,tarjetas_menos_2.5,tarjetas_menos,tarjetas,0.1282,0.1197,,,,0
+2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,tarjetas_mas_3.5,tarjetas_mas,tarjetas,0.7292,0.7408,,,,1
+2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,tarjetas_menos_3.5,tarjetas_menos,tarjetas,0.2708,0.2592,,,,0
+2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,tarjetas_mas_4.5,tarjetas_mas,tarjetas,0.5523,0.5632,,,,1
+2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,tarjetas_menos_4.5,tarjetas_menos,tarjetas,0.4477,0.4368,,,,0
+2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,tarjetas_mas_5.5,tarjetas_mas,tarjetas,0.3768,0.3839,,,,0
+2026-12-30,E0,Premier League,15:15,Aston Villa,Liverpool,A Madley,tarjetas_menos_5.5,tarjetas_menos,tarjetas,0.6232,0.6161,,,,1
+2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,1x2_local,1x2_local,resultado,0.24,0.1935,0.1898,4.96,0.1945,0
+2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,1x2_empate,1x2_empate,resultado,0.2595,0.2623,0.2253,4.18,0.2462,0
+2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,1x2_visitante,1x2_visitante,resultado,0.5004,0.5243,0.5849,1.61,0.5593,1
+2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,dc_1x,dc_1x,resultado,0.4996,0.4757,0.4151,,0.4407,0
+2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,dc_x2,dc_x2,resultado,0.76,0.8065,0.8102,,0.8055,1
+2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,dc_12,dc_12,resultado,0.7405,0.7377,0.7747,,0.7538,1
+2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,ambos_si,ambos_si,goles,0.5886,0.5925,,,,0
+2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,ambos_no,ambos_no,goles,0.4114,0.4075,,,,1
+2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,goles_mas_1.5,goles_mas,goles,0.8073,0.8268,,,,1
+2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,goles_menos_1.5,goles_menos,goles,0.1927,0.1732,,,,0
+2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,goles_mas_2.5,goles_mas,goles,0.567,0.584,0.5881,1.59,0.52,1
+2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,goles_menos_2.5,goles_menos,goles,0.433,0.416,0.4119,2.27,0.48,0
+2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,goles_mas_3.5,goles_mas,goles,0.343,0.3478,,,,1
+2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,goles_menos_3.5,goles_menos,goles,0.657,0.6522,,,,0
+2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,corners_mas_7.5,corners_mas,corners,0.7495,0.7499,,,,1
+2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,corners_menos_7.5,corners_menos,corners,0.2505,0.2501,,,,0
+2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,corners_mas_8.5,corners_mas,corners,0.6299,0.6361,,,,1
+2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,corners_menos_8.5,corners_menos,corners,0.3701,0.3639,,,,0
+2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,corners_mas_9.5,corners_mas,corners,0.5014,0.5136,,,,0
+2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,corners_menos_9.5,corners_menos,corners,0.4986,0.4864,,,,1
+2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,corners_mas_10.5,corners_mas,corners,0.3769,0.3937,,,,0
+2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,corners_menos_10.5,corners_menos,corners,0.6231,0.6063,,,,1
+2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,corners_mas_11.5,corners_mas,corners,0.2674,0.2859,,,,0
+2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,corners_menos_11.5,corners_menos,corners,0.7326,0.7141,,,,1
+2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,tarjetas_mas_2.5,tarjetas_mas,tarjetas,0.8481,0.8574,,,,1
+2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,tarjetas_menos_2.5,tarjetas_menos,tarjetas,0.1519,0.1426,,,,0
+2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,tarjetas_mas_3.5,tarjetas_mas,tarjetas,0.6909,0.7028,,,,1
+2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,tarjetas_menos_3.5,tarjetas_menos,tarjetas,0.3091,0.2972,,,,0
+2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,tarjetas_mas_4.5,tarjetas_mas,tarjetas,0.5061,0.5162,,,,0
+2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,tarjetas_menos_4.5,tarjetas_menos,tarjetas,0.4939,0.4838,,,,1
+2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,tarjetas_mas_5.5,tarjetas_mas,tarjetas,0.3323,0.3381,,,,0
+2026-12-30,E0,Premier League,15:15,Ipswich,Chelsea,D England,tarjetas_menos_5.5,tarjetas_menos,tarjetas,0.6677,0.6619,,,,1
