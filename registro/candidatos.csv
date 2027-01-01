@@ -221,3 +221,5 @@ fecha,id,liga,div,hora,local,visitante,arbitro,mercado,familia,grupo,prob_modelo
 2027-01-02,C23,Premier League,E0,10:00,Sunderland,Hull,S Barrott,corners_mas_7.5,corners,corners_mas,0.7454,0.7449,1.34,1.38,,,,
 2027-01-02,C24,Premier League,E0,10:00,Liverpool,Coventry,T Harrington,tarjetas_menos_4.5,tarjetas,tarjetas_menos,0.7477,0.7434,1.35,1.39,,,,
 2027-01-02,C25,Serie A,I1,12:00,Roma,Frosinone,,goles_mas_2.5,goles,goles_mas,0.7354,0.7566,1.32,1.36,1.2,0.7818,-0.0252,
+2027-01-01,C1,Premier League,E0,15:00,Leeds,Everton,F Hallam,goles_mas_1.5,goles,goles_mas,0.7266,0.7478,1.34,1.38,,,,
+2027-01-01,C2,Premier League,E0,15:00,Leeds,Everton,F Hallam,corners_mas_7.5,corners,corners_mas,0.7556,0.7547,1.33,1.36,,,,
